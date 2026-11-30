@@ -1,11 +1,11 @@
 # Stato dei canali
 
-Aggiornato il 2026-11-29 da `genera_lista.ps1`.
+Aggiornato il 2026-11-30 da `genera_lista.ps1`.
 
-- **368** canali in `lista_italia.m3u`, **79** con numero LCN in `lista_nazionali.m3u`
-- **77** canali con guida EPG (8294 programmi in `guida.xml.gz`)
-- Fonti EPG usate: epgshare01 (64), open-epg italy2 (4), open-epg italy3 (6), iptv-epg.org (3)
-- **7** canali tenuti anche se oggi non hanno risposto (tolleranza di 3 giorni)
+- **370** canali in `lista_italia.m3u`, **79** con numero LCN in `lista_nazionali.m3u`
+- **77** canali con guida EPG (8114 programmi in `guida.xml.gz`)
+- Fonti EPG usate: epgshare01 (63), open-epg italy2 (4), open-epg italy3 (6), iptv-epg.org (4)
+- **8** canali tenuti anche se oggi non hanno risposto (tolleranza di 3 giorni)
 
 ## Numeri LCN senza un flusso funzionante
 
@@ -147,6 +147,7 @@ Mediaset Italia - America · Mediaset Italia - Australia e Asia · Mediaset Ital
 |  | Radio Iglesias Visual Radio | Musica e Radiovisione | 59d7d6f47d7fc.streamlock.net |  |  |
 |  | Radio Immagine Tv | Musica e Radiovisione | media.velcom.it |  |  |
 |  | Radio Italia Cina Tv | Musica e Radiovisione | 585b674743bbb.streamlock.net |  |  |
+|  | Radio Juke Box TV | Musica e Radiovisione | 5926fc9c7c5b2.streamlock.net |  |  |
 |  | Radio Kiss Kiss Italia TV | Musica e Radiovisione | 58f12ffd2447a.streamlock.net |  |  |
 |  | Radio Kiss Kiss Napoli TV | Musica e Radiovisione | 58f12ffd2447a.streamlock.net |  |  |
 |  | Radio Libertà | Musica e Radiovisione | router.xdevel.com |  |  |
@@ -157,7 +158,7 @@ Mediaset Italia - America · Mediaset Italia - Australia e Asia · Mediaset Ital
 |  | Radio Norba Tv | Musica e Radiovisione | router.xdevel.com | ✓ |  |
 |  | Radio Number One TV | Musica e Radiovisione | 56b50ada2d659.streamlock.net |  |  |
 |  | Radio Padova TV | Musica e Radiovisione | 58d921499d3d3.streamlock.net |  |  |
-|  | Radio Piter Pan Tv | Musica e Radiovisione | tvd-piter.fluid.stream |  | non ha risposto oggi |
+|  | Radio Piter Pan Tv | Musica e Radiovisione | tvd-piter.fluid.stream |  |  |
 |  | Radio Punto Zero TV | Musica e Radiovisione | 58d921499d3d3.streamlock.net |  |  |
 |  | Radio Radiosa Tv | Musica e Radiovisione | stream7.zivoli.it |  |  |
 |  | Radio Ritmo 80 TV | Musica e Radiovisione | tvd-rit80.fluid.stream |  |  |
@@ -182,7 +183,7 @@ Mediaset Italia - America · Mediaset Italia - Australia e Asia · Mediaset Ital
 |  | 111 Tv | Locali e altri | 5db313b643fd8.streamlock.net |  |  |
 |  | 12 Tv Parma | Locali e altri | 5929b138b139d.streamlock.net |  |  |
 |  | 4 You Tv | Locali e altri | streamsrv2.nets-sr.com |  |  |
-|  | 50 Canale | Locali e altri | load-balancer.azotosolutions.com |  | non risponde da 2 giorni |
+|  | 50 Canale | Locali e altri | load-balancer.azotosolutions.com |  | non risponde da 3 giorni |
 |  | 7 Gold | Locali e altri | streamcdnr6-dddfac816632463dac50b21109dc1bb3.msvdn.net |  |  |
 |  | 70-80 TV | Locali e altri | 585b674743bbb.streamlock.net |  |  |
 |  | A2i TV | Locali e altri | stream.sen-gt.com |  |  |
@@ -197,7 +198,7 @@ Mediaset Italia - America · Mediaset Italia - Australia e Asia · Mediaset Ital
 |  | Arte Network Orler | Locali e altri | tsw.streamingwebtv24.it |  |  |
 |  | Aurora Arte | Locali e altri | 59d7d6f47d7fc.streamlock.net |  |  |
 |  | Azzurra Tv Vco | Locali e altri | ed05.top-ix.org |  |  |
-|  | Bella e Monella TV | Locali e altri | 58d921499d3d3.streamlock.net |  | non ha risposto oggi |
+|  | Bella e Monella TV | Locali e altri | 58d921499d3d3.streamlock.net |  |  |
 |  | Bergamo Tv | Locali e altri | db142859fd5541b09de25d6507f1f2d3.msvdn.net |  |  |
 |  | Cafe Tv 24 | Locali e altri | srvx1.selftv.video |  |  |
 |  | Calabria tv | Locali e altri | 64b16f23efbee.streamlock.net |  | geobloccato, non verificato |
@@ -211,7 +212,7 @@ Mediaset Italia - America · Mediaset Italia - Australia e Asia · Mediaset Ital
 |  | Canale Italia | Locali e altri | ovp-live.akamaized.net |  |  |
 |  | Casa Italia 53 | Locali e altri | ovp-live.akamaized.net |  |  |
 |  | Casa Sanremo Tv | Locali e altri | router.xdevel.com |  |  |
-|  | Castrovillari Tv | Locali e altri | msh0062.stream.seeweb.it |  | non ha risposto oggi |
+|  | Castrovillari Tv | Locali e altri | msh0062.stream.seeweb.it |  | non risponde da 2 giorni |
 |  | Cittaceleste Tv | Locali e altri | sportitaliaamd.akamaized.net |  |  |
 |  | Class TV Moda | Locali e altri | www.dailymotion.com |  |  |
 |  | Company Tv | Locali e altri | company.fluid.stream |  |  |
@@ -221,7 +222,7 @@ Mediaset Italia - America · Mediaset Italia - Australia e Asia · Mediaset Ital
 |  | Delta Tv | Locali e altri | hbbtv-server.zivoli.it |  |  |
 |  | Deluxe 139 | Locali e altri | 59d7d6f47d7fc.streamlock.net |  |  |
 |  | Di.Tv 80 | Locali e altri | 5f22d76e220e1.streamlock.net |  |  |
-|  | Digital Tv7 Benevento | Locali e altri | streaming.senecadot.com |  | non ha risposto oggi |
+|  | Digital Tv7 Benevento | Locali e altri | streaming.senecadot.com |  | non risponde da 2 giorni |
 |  | Easy Tv Canale 190 | Locali e altri | diretta.arcapuglia.it |  |  |
 |  | E'live Brescia Tv | Locali e altri | 59d7d6f47d7fc.streamlock.net |  |  |
 |  | Enjoy Television | Locali e altri | str27.fluid.stream |  |  |
@@ -235,8 +236,8 @@ Mediaset Italia - America · Mediaset Italia - Australia e Asia · Mediaset Ital
 |  | Globo Tv | Locali e altri | nrvideo1.newradio.it |  |  |
 |  | Globus Television | Locali e altri | cdn.cubws.com |  |  |
 |  | Gold Tv | Locali e altri | 5f11919dca3bd.streamlock.net |  |  |
-|  | GRP Televisione | Locali e altri | webstream.multistream.it |  |  |
-|  | GRP VERATV | Locali e altri | webstream.multistream.it |  |  |
+|  | GRP Televisione | Locali e altri | webstream.multistream.it |  | non ha risposto oggi |
+|  | GRP VERATV | Locali e altri | webstream.multistream.it |  | non ha risposto oggi |
 |  | Icaro Tv Rimini | Locali e altri | 59d7d6f47d7fc.streamlock.net |  |  |
 |  | Italia2TV | Locali e altri | wms.shared.streamshow.it |  |  |
 |  | Iunior Tv | Locali e altri | 5f22d76e220e1.streamlock.net |  |  |
@@ -261,8 +262,8 @@ Mediaset Italia - America · Mediaset Italia - Australia e Asia · Mediaset Ital
 |  | NTI Canale 271 | Locali e altri | www.ntimedia.it |  |  |
 |  | Nuova Tv 1 | Locali e altri | nuovatv.net |  | geobloccato, non verificato |
 |  | Nuova Tv 2 | Locali e altri | nuovatv.net |  | geobloccato, non verificato |
-|  | Nuvola Tv | Locali e altri | stream.nuvola.tv |  |  |
-|  | Odeon 24 | Locali e altri | 5f11919dca3bd.streamlock.net |  |  |
+|  | Nuvola Tv | Locali e altri | stream.nuvola.tv |  | non ha risposto oggi |
+|  | Odeon 24 | Locali e altri | 5f11919dca3bd.streamlock.net |  | non ha risposto oggi |
 |  | Onda Novara Tv | Locali e altri | 585b674743bbb.streamlock.net |  |  |
 |  | Onda TV | Locali e altri | 5926fc9c7c5b2.streamlock.net |  |  |
 |  | Onda Tv Sicilia | Locali e altri | 5926fc9c7c5b2.streamlock.net |  |  |
@@ -275,7 +276,7 @@ Mediaset Italia - America · Mediaset Italia - Australia e Asia · Mediaset Ital
 |  | Peer TV Südtirol | Locali e altri | iptv.peer.biz |  |  |
 |  | Pesca e Caccia | Locali e altri | 102.129.186.182 |  |  |
 |  | Prima Tv Napoli | Locali e altri | 57068da1deb21.streamlock.net |  |  |
-|  | Prima Tv Sicilia | Locali e altri | 5db313b643fd8.streamlock.net |  |  |
+|  | Prima Tv Sicilia | Locali e altri | 5db313b643fd8.streamlock.net |  | non ha risposto oggi |
 |  | PrimaFREE | Locali e altri | 5f22d76e220e1.streamlock.net |  |  |
 |  | Primocanale | Locali e altri | msh0203.stream.seeweb.it |  |  |
 |  | Quarto Canale Flegreo | Locali e altri | live.mariatvcdn.com |  |  |
@@ -326,6 +327,7 @@ Mediaset Italia - America · Mediaset Italia - Australia e Asia · Mediaset Ital
 |  | Tele Golfo RTG | Locali e altri | nrvideo1.newradio.it |  |  |
 |  | Tele Granducato | Locali e altri | www.granducatotv.eu |  |  |
 |  | Tele Ischia | Locali e altri | 57068da1deb21.streamlock.net |  |  |
+|  | Tele Jonio | Locali e altri | 59d7d6f47d7fc.streamlock.net |  |  |
 |  | Tele Lacco Ameno | Locali e altri | rst2.saiuzwebnetwork.it |  |  |
 |  | Tele Laser | Locali e altri | 585b674743bbb.streamlock.net |  |  |
 |  | Tele Liguria Sud | Locali e altri | 64b16f23efbee.streamlock.net |  | geobloccato, non verificato |
@@ -338,7 +340,6 @@ Mediaset Italia - America · Mediaset Italia - Australia e Asia · Mediaset Ital
 |  | Tele Pace Trento | Locali e altri | 5a1178b42cc03.streamlock.net |  |  |
 |  | Tele Piadena | Locali e altri | stream3.xdevel.com |  |  |
 |  | Tele Ritmo | Locali e altri | ed04.top-ix.org |  |  |
-|  | Tele Stabia / Gigli TV | Locali e altri | stream3.aswifi.it |  | non risponde da 3 giorni |
 |  | Tele Sud Puglia | Locali e altri | 64b16f23efbee.streamlock.net |  | geobloccato, non verificato |
 |  | Tele Tricolore | Locali e altri | 59d7d6f47d7fc.streamlock.net |  |  |
 |  | Tele8 Tv | Locali e altri | 57068da1deb21.streamlock.net |  |  |
@@ -374,10 +375,11 @@ Mediaset Italia - America · Mediaset Italia - Australia e Asia · Mediaset Ital
 |  | Tv Luna Napoli | Locali e altri | diretta.arcapuglia.it |  |  |
 |  | Tv Prato | Locali e altri | live.mariatvcdn.com |  |  |
 |  | Tv Qui Modena | Locali e altri | 59d7d6f47d7fc.streamlock.net |  |  |
+|  | Tv Yes | Locali e altri | stream1.aswifi.it |  |  |
 |  | tv9 Telemaremma | Locali e altri | rtmp-live-ingest-us-east-1-universe-dacast-com.akamaized.net |  |  |
 |  | Tva Vicenza | Locali e altri | fms.tvavicenza.it |  |  |
 |  | TVL | Locali e altri | oj7lnw79lg82-hls-live.mariatvcdn.it |  |  |
-|  | Tvm Palermo | Locali e altri | 5db313b643fd8.streamlock.net |  | non ha risposto oggi |
+|  | Tvm Palermo | Locali e altri | 5db313b643fd8.streamlock.net |  |  |
 |  | Tvrs Tv | Locali e altri | cdn8.streamshow.it |  |  |
 |  | Umbria Tv | Locali e altri | umbriatv.stream.rubidia.it |  |  |
 |  | UniNettuno University TV | Locali e altri | stream6-rai-it.akamaized.net |  | geobloccato, non verificato |
