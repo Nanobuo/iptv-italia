@@ -33,7 +33,7 @@ Lo stato aggiornato di ogni canale (fonte usata, guida, eventuali problemi) è i
 | Istituzionali | Camera dei Deputati, Senato |
 | Locali e altri | Emittenti regionali e locali |
 
-I canali Rai usano i flussi ufficiali Rai, in 1080p dove Rai lo trasmette (Rai 1, Rai 2, Rai 3, Rai Sport). Funzionano nei lettori installati (VLC, MPV, Kodi, TiviMate…) ma non in quelli che girano nel browser. Alcuni flussi, soprattutto Rai e Mediaset, sono visibili solo da connessioni italiane.
+I canali Rai usano i flussi ufficiali Rai, in 1080p dove Rai lo trasmette (Rai 1, Rai 2, Rai 3, Rai Sport). Funzionano nei lettori installati (VLC, MPV, Kodi, TiviMate…) ma non in quelli che girano nel browser. La7 usa una ritrasmissione a 1080p, perché il flusso web di La7 si ferma a 720p; se non risponde, lo script torna al flusso La7. Alcuni flussi, soprattutto Rai e Mediaset, sono visibili solo da connessioni italiane.
 
 I canali nazionali hanno la **numerazione LCN italiana** del digitale terrestre (Rai 1 = 1, Canale 5 = 5, La7 = 7, Rai 4 = 21, Real Time = 31, DMAX = 52…), quindi nel player compaiono nello stesso ordine del telecomando. Le emittenti locali, la cui numerazione cambia da regione a regione, sono in fondo senza numero.
 

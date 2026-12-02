@@ -171,8 +171,11 @@ function Scrivi-M3U([string]$file, $canali) {
 
 # Fonti scelte a mano, che hanno la precedenza su quelle delle playlist sorgente.
 # Rai 2: relinker ufficiale, fissato qui per non perderlo se sparisce dalle sorgenti.
+# La7: ritrasmissione su CloudFront a 1080p (~5 Mbit/s); il flusso La7 (anche quello del sito, con DRM)
+#      si ferma a 720p. Se non risponde, si torna al flusso La7 delle sorgenti.
 $FONTI_FISSE = @(
-  @{ Nome = 'Rai 2'; Id = 'Rai2.it'; Url = 'https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=308718&output=7&forceUserAgent=raiplayappletv' }
+  @{ Nome = 'Rai 2'; Id = 'Rai2.it'; Url = 'https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=308718&output=7&forceUserAgent=raiplayappletv'; Geo = $true }
+  @{ Nome = 'La7'; Id = 'LA7.HD.it'; Url = 'https://d3k8wzt41aflvx.cloudfront.net/LA7HD/Live.m3u8'; Geo = $false }
 )
 
 # Server che rispondono solo dall'Italia ma che le sorgenti non segnalano come geobloccati.
@@ -190,7 +193,7 @@ $HOST_SOLO_ITALIA = @(
 Write-Host '1/5  Scarico le playlist sorgente...'
 $voci = @()
 foreach ($f in $FONTI_FISSE) {
-  $voci += [pscustomobject]@{ Nome = $f.Nome; Attr = @{ 'tvg-id' = $f.Id; 'tvg-name' = $f.Nome }; Opz = @(); Url = $f.Url; Fonte = 'fissa'; UA = $null; Referer = $null; Geo = $true }
+  $voci += [pscustomobject]@{ Nome = $f.Nome; Attr = @{ 'tvg-id' = $f.Id; 'tvg-name' = $f.Nome }; Opz = @(); Url = $f.Url; Fonte = 'fissa'; UA = $null; Referer = $null; Geo = $f.Geo }
 }
 $voci += Leggi-M3U (Scarica $FONTE_FREETV) 'Free-TV'
 $org = Leggi-M3U (Scarica $FONTE_IPTVORG) 'iptv-org'
