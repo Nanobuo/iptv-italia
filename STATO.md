@@ -1,11 +1,11 @@
 # Stato dei canali
 
-Aggiornato il 2026-12-01 da `genera_lista.ps1`.
+Aggiornato il 2026-12-02 da `genera_lista.ps1`.
 
 - **369** canali in `lista_italia.m3u`, **79** con numero LCN in `lista_nazionali.m3u`
-- **76** canali con guida EPG (7090 programmi in `guida.xml.gz`)
+- **76** canali con guida EPG (8274 programmi in `guida.xml.gz`)
 - Fonti EPG usate: epgshare01 (63), open-epg italy2 (4), open-epg italy3 (6), iptv-epg.org (3)
-- **8** canali tenuti anche se oggi non hanno risposto (tolleranza di 3 giorni)
+- **6** canali tenuti anche se oggi non hanno risposto (tolleranza di 3 giorni)
 
 ## Numeri LCN senza un flusso funzionante
 
@@ -27,7 +27,7 @@ Mediaset Italia - America · Mediaset Italia - Australia e Asia · Mediaset Ital
 | 4 | Rete 4 | Mediaset | live02-seg.msf.cdn.mediaset.net | ✓ | geobloccato, non verificato |
 | 5 | Canale 5 | Mediaset | live02-seg.msf.cdn.mediaset.net | ✓ | geobloccato, non verificato |
 | 6 | Italia 1 | Mediaset | live02-seg.msf.cdn.mediaset.net | ✓ | geobloccato, non verificato |
-| 7 | La7 | Nazionali | d1chghleocc9sm.cloudfront.net | ✓ |  |
+| 7 | La7 | Nazionali | d3k8wzt41aflvx.cloudfront.net | ✓ |  |
 | 8 | TV8 | Nazionali | hlslive-web-gcdn-skycdn-it.akamaized.net | ✓ | geobloccato, non verificato |
 | 9 | Nove | Nazionali | streaming.aurora.enhanced.live | ✓ |  |
 | 20 | 20 Mediaset | Mediaset | live02-seg.msf.cdn.mediaset.net | ✓ | geobloccato, non verificato |
@@ -53,7 +53,7 @@ Mediaset Italia - America · Mediaset Italia - Australia e Asia · Mediaset Ital
 | 40 | BOING | Mediaset | live02-seg.msf.cdn.mediaset.net | ✓ | geobloccato, non verificato |
 | 42 | Rai Gulp | Rai | mediapolis.rai.it | ✓ | geobloccato, non verificato |
 | 43 | Rai YoYo | Rai | mediapolis.rai.it | ✓ | geobloccato, non verificato |
-| 45 | Boing Plus | Mediaset | 95.141.36.9 |  | non ha risposto oggi |
+| 45 | Boing Plus | Mediaset | 95.141.36.9 |  | non risponde da 2 giorni |
 | 46 | Cartoonito | Mediaset | live02-seg.msf.cdn.mediaset.net | ✓ | geobloccato, non verificato |
 | 47 | Super! | Nazionali | 495c5a85d9074f29acffeaea9e0215eb.msvdn.net | ✓ |  |
 | 48 | Rai News 24 | Rai | mediapolis.rai.it | ✓ | geobloccato, non verificato |
@@ -142,10 +142,10 @@ Mediaset Italia - America · Mediaset Italia - Australia e Asia · Mediaset Ital
 |  | Radio Delta 1 TV | Musica e Radiovisione | stream6.xdevel.com |  |  |
 |  | Radio Digiesse TV | Musica e Radiovisione | w1.mediastreaming.it |  |  |
 |  | Radio Ibiza | Musica e Radiovisione | str48.fluid.stream |  |  |
-|  | Radio Iglesias | Musica e Radiovisione | wms.shared.streamshow.it |  | non ha risposto oggi |
-|  | Radio Iglesias Visual Radio | Musica e Radiovisione | 59d7d6f47d7fc.streamlock.net |  | non ha risposto oggi |
+|  | Radio Iglesias | Musica e Radiovisione | wms.shared.streamshow.it |  | non risponde da 2 giorni |
+|  | Radio Iglesias Visual Radio | Musica e Radiovisione | 59d7d6f47d7fc.streamlock.net |  | non risponde da 2 giorni |
 |  | Radio Immagine Tv | Musica e Radiovisione | media.velcom.it |  |  |
-|  | Radio Italia Cina Tv | Musica e Radiovisione | 585b674743bbb.streamlock.net |  |  |
+|  | Radio Italia Cina Tv | Musica e Radiovisione | 585b674743bbb.streamlock.net |  | non ha risposto oggi |
 |  | Radio Juke Box TV | Musica e Radiovisione | 5926fc9c7c5b2.streamlock.net |  |  |
 |  | Radio Kiss Kiss Italia TV | Musica e Radiovisione | 58f12ffd2447a.streamlock.net |  |  |
 |  | Radio Kiss Kiss Napoli TV | Musica e Radiovisione | 58f12ffd2447a.streamlock.net |  |  |
@@ -176,12 +176,13 @@ Mediaset Italia - America · Mediaset Italia - Australia e Asia · Mediaset Ital
 |  | TRSP Tele Radio San Pietro | Musica e Radiovisione | 5a1178b42cc03.streamlock.net |  |  |
 |  | Vintage Radio Tv | Musica e Radiovisione | 5f22d76e220e1.streamlock.net |  |  |
 |  | Virgin Radio TV | Musica e Radiovisione | live02-seg.msr.cdn.mediaset.net | ✓ | geobloccato, non verificato |
-|  | Visual Radio | Musica e Radiovisione | wms.shared.streamshow.it |  | non ha risposto oggi |
+|  | Visual Radio | Musica e Radiovisione | wms.shared.streamshow.it |  | non risponde da 2 giorni |
 |  | Camera dei Deputati | Istituzionali | video-ar.radioradicale.it |  |  |
 |  | Senato TV | Istituzionali | senato-live.morescreens.com |  |  |
 |  | 111 Tv | Locali e altri | 5db313b643fd8.streamlock.net |  |  |
 |  | 12 Tv Parma | Locali e altri | 5929b138b139d.streamlock.net |  |  |
-|  | 4 You Tv | Locali e altri | streamsrv2.nets-sr.com |  |  |
+|  | 4 You Tv | Locali e altri | streamsrv2.nets-sr.com |  | non ha risposto oggi |
+|  | 50 Canale | Locali e altri | load-balancer.azotosolutions.com |  |  |
 |  | 7 Gold | Locali e altri | streamcdnr6-dddfac816632463dac50b21109dc1bb3.msvdn.net |  |  |
 |  | 70-80 TV | Locali e altri | 585b674743bbb.streamlock.net |  |  |
 |  | A2i TV | Locali e altri | stream.sen-gt.com |  |  |
@@ -220,7 +221,6 @@ Mediaset Italia - America · Mediaset Italia - Australia e Asia · Mediaset Ital
 |  | Delta Tv | Locali e altri | hbbtv-server.zivoli.it |  |  |
 |  | Deluxe 139 | Locali e altri | 59d7d6f47d7fc.streamlock.net |  |  |
 |  | Di.Tv 80 | Locali e altri | 5f22d76e220e1.streamlock.net |  |  |
-|  | Digital Tv7 Benevento | Locali e altri | streaming.senecadot.com |  | non risponde da 3 giorni |
 |  | Easy Tv Canale 190 | Locali e altri | diretta.arcapuglia.it |  |  |
 |  | E'live Brescia Tv | Locali e altri | 59d7d6f47d7fc.streamlock.net |  |  |
 |  | Enjoy Television | Locali e altri | str27.fluid.stream |  |  |
@@ -250,7 +250,7 @@ Mediaset Italia - America · Mediaset Italia - Australia e Asia · Mediaset Ital
 |  | Lazio Tv | Locali e altri | 5f11919dca3bd.streamlock.net |  |  |
 |  | Le Cronache Lucane Tv | Locali e altri | stucazz.com |  |  |
 |  | Le Cronache TV | Locali e altri | 77.68.40.210 |  |  |
-|  | Lira Tv | Locali e altri | a928c0678d284da5b383f29ecc5dfeec.msvdn.net |  | non ha risposto oggi |
+|  | Lira Tv | Locali e altri | a928c0678d284da5b383f29ecc5dfeec.msvdn.net |  |  |
 |  | Lombardia Tv | Locali e altri | 5db313b643fd8.streamlock.net |  |  |
 |  | Made in BO | Locali e altri | srvx1.selftv.video |  |  |
 |  | Maria Vision Italia | Locali e altri | 1601580044.rsc.cdn77.org |  |  |
@@ -274,11 +274,11 @@ Mediaset Italia - America · Mediaset Italia - Australia e Asia · Mediaset Ital
 |  | Peer TV Südtirol | Locali e altri | iptv.peer.biz |  |  |
 |  | Pesca e Caccia | Locali e altri | 102.129.186.182 |  |  |
 |  | Prima Tv Napoli | Locali e altri | 57068da1deb21.streamlock.net |  |  |
-|  | Prima Tv Sicilia | Locali e altri | 5db313b643fd8.streamlock.net |  | non risponde da 2 giorni |
+|  | Prima Tv Sicilia | Locali e altri | 5db313b643fd8.streamlock.net |  |  |
 |  | PrimaFREE | Locali e altri | 5f22d76e220e1.streamlock.net |  |  |
 |  | Primocanale | Locali e altri | msh0203.stream.seeweb.it |  |  |
 |  | Quarto Canale Flegreo | Locali e altri | live.mariatvcdn.com |  |  |
-|  | Ran Friul | Locali e altri | load-balancer.azotosolutions.com |  | non ha risposto oggi |
+|  | Ran Friul | Locali e altri | load-balancer.azotosolutions.com |  |  |
 |  | Reggio Tv | Locali e altri | cdn10.streamshow.it |  |  |
 |  | Rete 55 | Locali e altri | live1.giocabet.tv |  |  |
 |  | Rete 7 Tv | Locali e altri | stream.ets-sistemi.it |  |  |
