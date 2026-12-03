@@ -1,0 +1,48 @@
+name: Controlla numerazione LCN
+
+on:
+  schedule:
+    - cron: '23 6 2 * *'   # il 2 di ogni mese alle 06:23 UTC
+  workflow_dispatch:        # avvio manuale dalla scheda Actions
+
+permissions:
+  contents: read
+  issues: write
+
+env:
+  GH_TOKEN: ${{ github.token }}
+  TITOLO: Numerazione LCN da aggiornare
+
+jobs:
+  controlla:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Confronta lcn.csv con Wikipedia
+        shell: pwsh
+        run: ./controlla_lcn.ps1 -Rapporto lcn_differenze.md
+
+      - name: Apri, aggiorna o chiudi la issue
+        shell: pwsh
+        # una sola issue aperta con questo titolo: si aggiorna ogni mese e si chiude quando le tabelle coincidono
+        run: |
+          $repo = $env:GITHUB_REPOSITORY
+          $aperta = gh api "repos/$repo/issues?state=open&per_page=100" | ConvertFrom-Json |
+            Where-Object { $_.title -eq $env:TITOLO -and -not $_.pull_request } | Select-Object -First 1
+          $oggi = Get-Date -Format 'yyyy-MM-dd'
+          if (Test-Path lcn_differenze.md) {
+            if ($aperta) {
+              gh api -X PATCH "repos/$repo/issues/$($aperta.number)" -F body=@lcn_differenze.md | Out-Null
+              gh api -X POST "repos/$repo/issues/$($aperta.number)/comments" -f body="Controllo del $oggi`: differenze ancora presenti, descrizione aggiornata." | Out-Null
+              Write-Host "Issue #$($aperta.number) aggiornata"
+            } else {
+              gh api -X POST "repos/$repo/issues" -f title="$env:TITOLO" -F body=@lcn_differenze.md | Out-Null
+              Write-Host 'Issue aperta'
+            }
+          } elseif ($aperta) {
+            gh api -X POST "repos/$repo/issues/$($aperta.number)/comments" -f body="Controllo del $oggi`: lcn.csv coincide con Wikipedia." | Out-Null
+            gh api -X PATCH "repos/$repo/issues/$($aperta.number)" -f state=closed | Out-Null
+            Write-Host "Issue #$($aperta.number) chiusa"
+          }

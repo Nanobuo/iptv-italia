@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IPTV Italia</title>
+<meta name="description" content="Playlist gratuita dei canali TV italiani in chiaro, con guida EPG e liste per regione.">
+<style>
+  :root {
+    --sfondo: #f6f7f9; --carta: #ffffff; --testo: #1b1f24; --tenue: #5b6470; --bordo: #dde1e6;
+    --accento: #0b6bcb; --accento-testo: #ffffff; --ok: #1a7f37; --avviso: #9a6700; --riga: #f0f2f5;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --sfondo: #0f1216; --carta: #171b21; --testo: #e6e9ed; --tenue: #9aa4b1; --bordo: #2b323b;
+      --accento: #4c9dff; --accento-testo: #0f1216; --ok: #3fb950; --avviso: #d29922; --riga: #1d2229;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--sfondo); color: var(--testo);
+         font: 15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 1000px; margin: 0 auto; padding: 24px 16px 48px; }
+  h1 { font-size: 26px; margin: 0 0 4px; }
+  h2 { font-size: 17px; margin: 0 0 12px; }
+  p { margin: 0 0 8px; }
+  a { color: var(--accento); }
+  .tenue { color: var(--tenue); }
+  .carta { background: var(--carta); border: 1px solid var(--bordo); border-radius: 10px; padding: 16px; margin-top: 20px; }
+  .indirizzo { display: flex; gap: 8px; align-items: stretch; margin: 6px 0 14px; }
+  .indirizzo code { flex: 1; min-width: 0; overflow-x: auto; white-space: nowrap; padding: 8px 10px;
+                    background: var(--riga); border: 1px solid var(--bordo); border-radius: 6px; font-size: 13.5px; }
+  button, select, input { font: inherit; color: inherit; }
+  button { cursor: pointer; border: 1px solid var(--bordo); background: var(--carta); border-radius: 6px; padding: 6px 12px; }
+  button.primario { background: var(--accento); color: var(--accento-testo); border-color: var(--accento); }
+  button:focus-visible, select:focus-visible, input:focus-visible { outline: 2px solid var(--accento); outline-offset: 1px; }
+  select { max-width: 100%; }
+  select, input[type=search] { border: 1px solid var(--bordo); background: var(--carta); border-radius: 6px; padding: 7px 10px; }
+  label.voce { display: block; font-weight: 600; margin-top: 4px; }
+  .filtri { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 12px; }
+  .filtri input[type=search] { flex: 1 1 220px; }
+  .filtri label { display: flex; gap: 6px; align-items: center; }
+  .conteggio { margin: 0 0 8px; }
+  ul.canali { list-style: none; margin: 0; padding: 0; }
+  ul.canali li { display: grid; grid-template-columns: 44px 48px 1fr auto; gap: 10px; align-items: center;
+                 padding: 8px 4px; border-top: 1px solid var(--bordo); }
+  .lcn { font-variant-numeric: tabular-nums; font-weight: 600; text-align: right; color: var(--tenue); }
+  .logo { width: 48px; height: 32px; object-fit: contain; }
+  .nome { font-weight: 600; overflow-wrap: anywhere; }
+  .dettagli { font-size: 13px; color: var(--tenue); }
+  .etichetta { display: inline-block; font-size: 12px; padding: 0 6px; border-radius: 4px; border: 1px solid var(--bordo); margin-left: 4px; }
+  .etichetta.epg { color: var(--ok); border-color: currentColor; }
+  .etichetta.nota { color: var(--avviso); border-color: currentColor; }
+  .vuoto { padding: 24px 0; text-align: center; }
+  footer { margin-top: 28px; font-size: 13px; }
+  @media (max-width: 560px) {
+    ul.canali li { grid-template-columns: 36px 1fr auto; }
+    .logo { display: none; }
+    .indirizzo { flex-direction: column; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>IPTV Italia</h1>
+  <p class="tenue" id="sommario">Canali TV italiani in chiaro, con guida dei programmi.</p>
+
+  <section class="carta" aria-labelledby="t-aggiungi">
+    <h2 id="t-aggiungi">Aggiungi al tuo player</h2>
+    <label class="voce" for="scelta">Lista</label>
+    <select id="scelta">
+      <option value="italia.m3u">Completa: tutti i canali, comprese locali e radio</option>
+      <option value="nazionali.m3u">Nazionali: solo i canali con numero LCN</option>
+      <optgroup label="Nazionali + emittenti locali della regione" id="opzioni-regioni"></optgroup>
+    </select>
+    <div class="indirizzo">
+      <code id="url-lista"></code>
+      <button class="primario" data-copia="url-lista">Copia</button>
+    </div>
+    <label class="voce">Guida EPG <span class="tenue" style="font-weight:400">(di solito il player la carica da solo)</span></label>
+    <div class="indirizzo">
+      <code id="url-guida"></code>
+      <button data-copia="url-guida">Copia</button>
+    </div>
+    <p class="tenue">Funziona con VLC, Kodi (PVR IPTV Simple), TiviMate, MPV e gli altri player IPTV. I canali Rai e Mediaset si vedono solo da connessioni italiane.</p>
+  </section>
+
+  <section class="carta" aria-labelledby="t-canali">
+    <h2 id="t-canali">Canali</h2>
+    <div class="filtri">
+      <input type="search" id="cerca" placeholder="Cerca un canale…" aria-label="Cerca un canale">
+      <select id="gruppo" aria-label="Gruppo"><option value="">Tutti i gruppi</option></select>
+      <select id="regione" aria-label="Regione"><option value="">Tutte le regioni</option></select>
+      <label><input type="checkbox" id="solo-epg"> Con guida</label>
+    </div>
+    <p class="conteggio tenue" id="conteggio" aria-live="polite"></p>
+    <ul class="canali" id="elenco"></ul>
+  </section>
+
+  <footer class="tenue">
+    La lista viene aggiornata ogni notte. Questo sito non ospita video: contiene solo link a flussi pubblici e gratuiti delle emittenti.
+    Sorgente e stato dei canali su <a href="https://github.com/Nanobuo/iptv-italia">GitHub</a>.
+  </footer>
+</main>
+<script>
+(function () {
+  const $ = (id) => document.getElementById(id);
+  const assoluto = (file) => new URL(file, location.href).href;
+  let canali = [];
+
+  async function copia(testo, bottone) {
+    try { await navigator.clipboard.writeText(testo); }
+    catch (e) {
+      const t = document.createElement('textarea'); t.value = testo; document.body.appendChild(t);
+      t.select(); document.execCommand('copy'); t.remove();
+    }
+    const prima = bottone.textContent; bottone.textContent = 'Copiato'; setTimeout(() => bottone.textContent = prima, 1500);
+  }
+  document.addEventListener('click', (e) => {
+    const b = e.target.closest('button[data-copia], button[data-url]');
+    if (!b) return;
+    copia(b.dataset.url || $(b.dataset.copia).textContent, b);
+  });
+
+  function aggiornaUrl() { $('url-lista').textContent = assoluto($('scelta').value); }
+  $('scelta').addEventListener('change', aggiornaUrl);
+  $('url-guida').textContent = assoluto('guida.xml.gz');
+  aggiornaUrl();
+
+  function normalizza(s) { return s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]/g, ''); }
+
+  function mostra() {
+    const q = normalizza($('cerca').value), g = $('gruppo').value, r = $('regione').value, epg = $('solo-epg').checked;
+    const trovati = canali.filter((c) =>
+      (!q || c._k.includes(q) || String(c.lcn || '') === q) && (!g || c.g === g) &&
+      (!r || c.r === r) && (!epg || c.epg));
+    const ul = $('elenco'); ul.textContent = '';
+    const frammento = document.createDocumentFragment();
+    for (const c of trovati) {
+      const li = document.createElement('li');
+      const lcn = document.createElement('span'); lcn.className = 'lcn'; lcn.textContent = c.lcn || '';
+      const logo = document.createElement('img'); logo.className = 'logo'; logo.alt = ''; logo.loading = 'lazy';
+      if (c.logo) { logo.src = c.logo; logo.onerror = () => logo.style.visibility = 'hidden'; } else logo.style.visibility = 'hidden';
+      const testo = document.createElement('div');
+      const nome = document.createElement('div'); nome.className = 'nome'; nome.textContent = c.n;
+      if (c.epg) { const e = document.createElement('span'); e.className = 'etichetta epg'; e.textContent = 'guida'; nome.append(e); }
+      if (c.nota) { const e = document.createElement('span'); e.className = 'etichetta nota'; e.textContent = c.nota; nome.append(e); }
+      const det = document.createElement('div'); det.className = 'dettagli'; det.textContent = [c.g, c.r].filter(Boolean).join(' · ');
+      testo.append(nome, det);
+      const b = document.createElement('button'); b.textContent = 'Copia link'; b.dataset.url = c.u;
+      b.setAttribute('aria-label', 'Copia il link di ' + c.n);
+      li.append(lcn, logo, testo, b);
+      frammento.append(li);
+    }
+    ul.append(frammento);
+    $('conteggio').textContent = trovati.length === canali.length ? `${canali.length} canali` : `${trovati.length} di ${canali.length} canali`;
+    if (!trovati.length) { const li = document.createElement('li'); li.className = 'vuoto tenue'; li.style.display = 'block'; li.textContent = 'Nessun canale trovato.'; ul.append(li); }
+  }
+
+  fetch('canali.json', { cache: 'no-cache' }).then((r) => r.json()).then((d) => {
+    canali = d.canali.map((c) => Object.assign(c, { _k: normalizza(c.n) }));
+    const gruppi = [...new Set(canali.map((c) => c.g))];
+    for (const g of gruppi) $('gruppo').append(new Option(g, g));
+    for (const r of d.regioni) {
+      $('regione').append(new Option(r.nome, r.nome));
+      $('opzioni-regioni').append(new Option(r.nome, r.file));
+    }
+    const data = new Date(d.aggiornato + 'T12:00:00').toLocaleDateString('it-IT', { day: 'numeric', month: 'long', year: 'numeric' });
+    const naz = canali.filter((c) => c.lcn).length, epg = canali.filter((c) => c.epg).length;
+    $('sommario').textContent = `${canali.length} canali in chiaro, ${naz} nazionali con numero LCN, ${epg} con guida dei programmi. Aggiornata il ${data}.`;
+    for (const id of ['cerca', 'gruppo', 'regione', 'solo-epg']) $(id).addEventListener('input', mostra);
+    mostra();
+  }).catch(() => { $('conteggio').textContent = 'Elenco dei canali non disponibile al momento.'; });
+})();
+</script>
+</body>
+</html>
