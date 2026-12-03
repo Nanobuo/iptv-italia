@@ -2,3 +2,6 @@
 *.xml.gz
 stato.json
 stato.bak
+canali.json
+_site/
+lcn_differenze.md

@@ -11,8 +11,14 @@
     lista_italia.m3u     tutti i canali
     lista_nazionali.m3u  solo i canali con numero LCN nazionale
     guida.xml.gz         guida EPG dei soli canali in lista, unendo tutte le fonti
+    regioni\<regione>.m3u  per ogni regione: canali nazionali + emittenti locali di quella regione
+    canali.json          elenco dei canali per la pagina web (sito\index.html)
     STATO.md             rapporto sullo stato dei canali
     stato.json           ultima data in cui ogni flusso ha risposto (per la tolleranza)
+
+  Tabelle modificabili a mano (accanto allo script):
+    lcn.csv              numerazione LCN nazionale: numero;nomi del canale separati da |
+    regioni.csv          regione delle emittenti locali: canale;regione
 
   Uso:  powershell -ExecutionPolicy Bypass -File genera_lista.ps1 [-NoCheck] [-Backup] [-TieniGeo]
     -NoCheck   salta la verifica dei flussi (più veloce, ma include link morti)
@@ -28,6 +34,10 @@ param(
   [string]$Guida = (Join-Path $PSScriptRoot 'guida.xml.gz'),
   [string]$Rapporto = (Join-Path $PSScriptRoot 'STATO.md'),
   [string]$Stato = (Join-Path $PSScriptRoot 'stato.json'),
+  [string]$ElencoJson = (Join-Path $PSScriptRoot 'canali.json'),
+  [string]$CartellaRegioni = (Join-Path $PSScriptRoot 'regioni'),
+  [string]$TabellaLcn = (Join-Path $PSScriptRoot 'lcn.csv'),
+  [string]$TabellaRegioni = (Join-Path $PSScriptRoot 'regioni.csv'),
   [switch]$NoCheck,
   [switch]$Backup,
   [switch]$TieniGeo,
@@ -53,29 +63,12 @@ $FONTI_EPG = @(
 $GUIDA_URL = 'https://github.com/Nanobuo/iptv-italia/releases/download/dati/guida.xml.gz'
 $UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36'
 
-# Numerazione LCN nazionale del digitale terrestre (fonte: Wikipedia, "Servizi televisivi digitali
-# terrestri nazionali in Italia", ottobre 2026). Ogni numero ha uno o più nomi con cui il canale
-# compare nelle sorgenti. I canali locali (LCN 10-19, 71-99, 600+) cambiano per regione: restano senza numero.
-# STATO.md segnala i canali con guida ma senza numero: candidati da aggiungere qui.
-$LCN = @{
-  1 = 'Rai 1'; 2 = 'Rai 2'; 3 = 'Rai 3'; 4 = 'Rete 4'; 5 = 'Canale 5'; 6 = 'Italia 1'; 7 = 'La7'; 8 = 'TV8'; 9 = 'Nove'
-  20 = '20 Mediaset', '20'; 21 = 'Rai 4'; 22 = 'Iris'; 23 = 'Rai 5'; 24 = 'Rai Movie'; 25 = 'Rai Premium'; 26 = 'Cielo'
-  27 = '27 Twentyseven', 'Twentyseven'; 28 = 'TV2000', 'TV 2000'; 29 = 'La7 Cinema', 'La7d'; 30 = 'La 5'; 31 = 'Real Time'
-  32 = 'QVC'; 33 = 'Food Network'; 34 = 'Cine34'; 35 = 'Focus'; 36 = 'RTL 102.5'; 37 = 'Discovery Channel', 'Discovery'
-  38 = 'Giallo'; 39 = 'Top Crime'; 40 = 'Boing'; 41 = 'K2'; 42 = 'Rai Gulp'; 43 = 'Rai YoYo'; 44 = 'Frisbee'
-  45 = 'Boing Plus'; 46 = 'Cartoonito'; 47 = 'Super!'; 48 = 'Rai News 24'; 49 = 'Italia 2', 'Mediaset Italia2'
-  50 = 'Sky TG24'; 51 = 'TGCOM 24', 'TGCom24'; 52 = 'DMAX'; 54 = 'Rai Storia'; 55 = 'Mediaset Extra'
-  56 = 'HGTV', 'HGTV – Home & Garden Tv'; 58 = 'Rai Sport'; 59 = 'Turbo', 'Discovery Turbo', 'Motor Trend'
-  60 = 'Sportitalia', 'Sportitalia Plus'; 61 = 'Club TV'; 62 = 'Donna Sport TV'; 63 = 'IlSole24ORE TV'; 64 = 'SuperTennis'
-  65 = 'Alma TV'; 66 = 'Radio 105 TV', 'Radio 105'; 67 = 'R101 TV'; 68 = 'BOM Channel'; 69 = 'Deejay TV'
-  70 = 'Radio Italia TV', 'RadioItaliaTV'; 101 = 'Rai 4K'; 145 = 'Padre Pio TV'; 151 = 'EQUtv'; 157 = 'Fascino TV'
-  158 = 'Radio Kiss Kiss TV'; 167 = 'VH1'; 202 = 'Rai Radio 2 Visual Radio', 'Rai Radio 2 Visual'; 232 = 'Match Music'
-  233 = 'RTL 102.5 Caliente'; 234 = 'Cusano News 7'; 236 = 'Man-ga'; 241 = 'France 24'
-  246 = 'Radio 24 TV', 'Radio24-IlSole24OreTV'; 247 = 'BeJoy Kids'; 253 = 'Radio Radio TV'; 255 = 'Maria Vision'
-  257 = 'Gambero Rosso'; 258 = 'RadioFreccia'; 265 = 'RDS Social TV'; 266 = 'Radio Zeta'; 550 = 'San Marino RTV', 'RTV San Marino'
-  739 = 'RTL 102.5 Traffic'; 740 = 'RTL 102.5 Best'; 741 = 'RTL 102.5 Napule'; 742 = 'RTL 102.5 Disco'
-  744 = 'RTL 102.5 Bro&Sis'; 828 = 'Class CNBC'; 833 = 'SuperSix'; 441 = 'Italian Fishing TV'; 888 = 'Caccia e Pesca'
-}
+# Numerazione LCN nazionale del digitale terrestre, in lcn.csv (fonte: Wikipedia, "Servizi televisivi
+# digitali terrestri nazionali in Italia"; controllata ogni mese da controlla_lcn.ps1). Ogni numero ha uno
+# o più nomi, separati da |, con cui il canale compare nelle sorgenti. I canali locali (LCN 10-19, 71-99,
+# 600+) cambiano per regione: restano senza numero. STATO.md segnala i canali con guida ma senza numero.
+$LCN = @{}
+foreach ($r in (Import-Csv $TabellaLcn -Delimiter ';' -Encoding UTF8)) { $LCN[[int]$r.lcn] = @($r.nomi -split '\|' | ForEach-Object { $_.Trim() }) }
 
 function Scarica([string]$url) {
   $wc = New-Object Net.WebClient
@@ -129,6 +122,19 @@ function Leggi-M3U([byte[]]$dati, [string]$fonte) {
 
 $lcnPerNome = @{}
 foreach ($num in $LCN.Keys) { foreach ($alias in @($LCN[$num])) { $lcnPerNome[(Normalizza $alias)] = $num } }
+
+# Regione delle emittenti locali, in regioni.csv. STATO.md elenca le emittenti locali ancora senza regione.
+$REGIONI = 'Piemonte', "Valle d'Aosta", 'Lombardia', 'Trentino-Alto Adige', 'Veneto', 'Friuli Venezia Giulia', 'Liguria',
+  'Emilia-Romagna', 'Toscana', 'Umbria', 'Marche', 'Lazio', 'Abruzzo', 'Molise', 'Campania', 'Puglia', 'Basilicata',
+  'Calabria', 'Sicilia', 'Sardegna'
+$regionePerNome = @{}
+foreach ($r in (Import-Csv $TabellaRegioni -Delimiter ';' -Encoding UTF8)) {
+  if ($REGIONI -notcontains $r.regione) { throw "regioni.csv: regione sconosciuta '$($r.regione)' per '$($r.canale)'" }
+  $regionePerNome[(Sciolto $r.canale)] = $r.regione
+}
+
+# nome del file di una regione: "Valle d'Aosta" -> valle-d-aosta, "Friuli Venezia Giulia" -> friuli-venezia-giulia
+function Slug([string]$s) { [regex]::Replace($s.ToLowerInvariant(), '[^a-z0-9]+', '-').Trim('-') }
 
 function Trova-LCN($v) {
   foreach ($k in @((Normalizza $v.Nome), (Normalizza $v.Attr['tvg-name']))) {
@@ -351,7 +357,8 @@ $elenco = foreach ($k in $canali.Keys) {
   $chno = Trova-LCN $p
   $logo = ($lista | ForEach-Object { $_.Attr['tvg-logo'] } | Where-Object { $_ } | Select-Object -First 1)
   [pscustomobject]@{ Nome = $nome; Chno = $chno; Logo = $logo; Epg = $null; EpgId = $p.EpgId; EpgGuida = $p.EpgGuida; Cat = (Categoria $p ([bool]$p.EpgId) $chno)
-                     Flussi = $(if ($Backup) { $lista } else { @($p) }); Url = $p.Url; Nota = $p.Nota }
+                     Flussi = $(if ($Backup) { $lista } else { @($p) }); Url = $p.Url; Nota = $p.Nota
+                     Regione = $(if ($chno -eq 9999) { $regionePerNome[(Sciolto $nome)] }) }
 }
 # prima i canali con LCN nell'ordine del telecomando, poi gli altri per gruppo
 $elenco = $elenco | Sort-Object Chno, @{ e = { [array]::IndexOf($ordineCat, $_.Cat) } }, Nome
@@ -393,6 +400,25 @@ Write-Host '5/5  Scrivo playlist e rapporto...'
 Scrivi-M3U $Uscita $elenco
 $nazionali = @($elenco | Where-Object { $_.Chno -lt 9999 })
 Scrivi-M3U $UscitaNazionali $nazionali
+# una lista per regione, sempre tutte e 20 perché gli indirizzi restino validi: prima i nazionali, poi le locali
+if (-not (Test-Path $CartellaRegioni)) { New-Item -ItemType Directory $CartellaRegioni | Out-Null }
+foreach ($reg in $REGIONI) {
+  $locali = @($elenco | Where-Object { $_.Regione -eq $reg } | Sort-Object Nome)
+  Scrivi-M3U (Join-Path $CartellaRegioni "$(Slug $reg).m3u") (@($nazionali) + $locali)
+}
+
+# canali.json per la pagina web: chiavi corte per tenerlo leggero
+$json = foreach ($c in $elenco) {
+  $o = [ordered]@{ n = $c.Nome; g = $c.Cat; u = $c.Url }
+  if ($c.Chno -lt 9999) { $o.lcn = $c.Chno }
+  if ($c.Regione) { $o.r = $c.Regione }
+  if ($c.Logo) { $o.logo = $c.Logo }
+  if ($c.Epg) { $o.epg = 1 }
+  if ($c.Nota) { $o.nota = $c.Nota }
+  $o
+}
+$doc = [ordered]@{ aggiornato = $oggi.ToString('yyyy-MM-dd'); regioni = @($REGIONI | ForEach-Object { [ordered]@{ nome = $_; file = "regioni/$(Slug $_).m3u" } }); canali = @($json) }
+[IO.File]::WriteAllText($ElencoJson, (ConvertTo-Json $doc -Depth 4 -Compress), (New-Object Text.UTF8Encoding($false)))
 
 $md = New-Object Collections.Generic.List[string]
 $conEpg = @($elenco | Where-Object { $_.Epg }).Count
@@ -418,12 +444,22 @@ if ($senzaLcn.Count) {
   $md.Add(($senzaLcn | ForEach-Object { $_.Nome }) -join ' · ')
   $md.Add('')
 }
+$md.Add('## Liste regionali'); $md.Add('')
+$md.Add(($REGIONI | ForEach-Object { $r = $_; "$r $(@($elenco | Where-Object { $_.Regione -eq $r }).Count)" }) -join ' · ')
+$md.Add('')
+$senzaRegione = @($elenco | Where-Object { $_.Cat -eq 'Locali e altri' -and -not $_.Regione })
+if ($senzaRegione.Count) {
+  $md.Add('## Emittenti locali senza regione'); $md.Add('')
+  $md.Add('Compaiono solo nella lista completa. Per metterle in una lista regionale, aggiungile a `regioni.csv`:'); $md.Add('')
+  $md.Add(($senzaRegione | ForEach-Object { $_.Nome }) -join ' · ')
+  $md.Add('')
+}
 $md.Add('## Elenco'); $md.Add('')
-$md.Add('| LCN | Canale | Gruppo | Fonte | EPG | Note |')
-$md.Add('|---:|---|---|---|:---:|---|')
+$md.Add('| LCN | Canale | Gruppo | Regione | Fonte | EPG | Note |')
+$md.Add('|---:|---|---|---|---|:---:|---|')
 foreach ($c in $elenco) {
   $host_ = ([Uri]$c.Url).Host
-  $md.Add("| $(if ($c.Chno -lt 9999) { $c.Chno }) | $($c.Nome -replace '\|', '/') | $($c.Cat) | $host_ | $(if ($c.Epg) { '✓' } else { '' }) | $($c.Nota) |")
+  $md.Add("| $(if ($c.Chno -lt 9999) { $c.Chno }) | $($c.Nome -replace '\|', '/') | $($c.Cat) | $($c.Regione) | $host_ | $(if ($c.Epg) { '✓' } else { '' }) | $($c.Nota) |")
 }
 [IO.File]::WriteAllLines($Rapporto, $md, (New-Object Text.UTF8Encoding($false)))
 
