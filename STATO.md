@@ -1,11 +1,11 @@
 # Stato dei canali
 
-Aggiornato il 2026-12-06 da `genera_lista.ps1`.
+Aggiornato il 2026-12-07 da `genera_lista.ps1`.
 
 - **366** canali in `lista_italia.m3u`, **78** con numero LCN in `lista_nazionali.m3u`
-- **74** canali con guida EPG (8793 programmi in `guida.xml.gz`)
-- Fonti EPG usate: epgshare01 (65), iptv-epg.org (9)
-- **2** canali tenuti anche se oggi non hanno risposto (tolleranza di 3 giorni)
+- **74** canali con guida EPG (8768 programmi in `guida.xml.gz`)
+- Fonti EPG usate: epgshare01 (64), iptv-epg.org (10)
+- **6** canali tenuti anche se oggi non hanno risposto (tolleranza di 3 giorni)
 
 ## Numeri LCN senza un flusso funzionante
 
@@ -136,7 +136,7 @@ Compaiono solo nella lista completa. Per metterle in una lista regionale, aggiun
 |  | Radio TV Serie A | Sport |  | legaseriea-live-prd.cdn.netrw.it |  |  |
 |  | Rete 8 Sport | Sport | Abruzzo | 64b16f23efbee.streamlock.net |  | geobloccato, non verificato |
 |  | San Marino RTV Sport | Sport |  | d2hrvno5bw6tg2.cloudfront.net |  |  |
-|  | Sky Sport F1 | Sport |  | vuvuu-geil-m3u8.yaskar661.workers.dev | ✓ | non risponde da 2 giorni |
+|  | Sky Sport F1 | Sport |  | vuvuu-geil-m3u8.yaskar661.workers.dev | ✓ | non risponde da 3 giorni |
 |  | Sportitalia SOLOCALCIO | Sport |  | distribution.sportitalialive.it |  | geobloccato, non verificato |
 |  | 51 Radio TV | Musica e Radiovisione |  | wms.shared.streamshow.it |  |  |
 |  | 7 RadioVisione | Musica e Radiovisione |  | stream10.xdevel.com |  |  |
@@ -189,7 +189,7 @@ Compaiono solo nella lista completa. Per metterle in una lista regionale, aggiun
 |  | 111 Tv | Locali e altri |  | 5db313b643fd8.streamlock.net |  |  |
 |  | 12 Tv Parma | Locali e altri | Emilia-Romagna | 5929b138b139d.streamlock.net |  |  |
 |  | 4 You Tv | Locali e altri |  | streamsrv2.nets-sr.com |  |  |
-|  | 50 Canale | Locali e altri | Toscana | load-balancer.azotosolutions.com |  |  |
+|  | 50 Canale | Locali e altri | Toscana | load-balancer.azotosolutions.com |  | non ha risposto oggi |
 |  | 7 Gold | Locali e altri |  | streamcdnr6-dddfac816632463dac50b21109dc1bb3.msvdn.net |  |  |
 |  | 70-80 TV | Locali e altri |  | 585b674743bbb.streamlock.net |  |  |
 |  | A2i TV | Locali e altri |  | stream.sen-gt.com |  |  |
@@ -236,7 +236,7 @@ Compaiono solo nella lista completa. Per metterle in una lista regionale, aggiun
 |  | Entella Tv | Locali e altri | Liguria | 5f22d76e220e1.streamlock.net |  |  |
 |  | Espansione Tv | Locali e altri | Lombardia | srvx1.selftv.video |  |  |
 |  | Esperia Tv | Locali e altri |  | 59d7d6f47d7fc.streamlock.net |  |  |
-|  | Etna Espresso Channel | Locali e altri | Sicilia | 5db313b643fd8.streamlock.net |  |  |
+|  | Etna Espresso Channel | Locali e altri | Sicilia | 5db313b643fd8.streamlock.net |  | non ha risposto oggi |
 |  | Euro Tv | Locali e altri |  | 5f22d76e220e1.streamlock.net |  |  |
 |  | Fano Tv | Locali e altri | Marche | diretta.arcapuglia.it |  |  |
 |  | FM ITALIA | Locali e altri |  | stream2.xdevel.com |  |  |
@@ -251,7 +251,7 @@ Compaiono solo nella lista completa. Per metterle in una lista regionale, aggiun
 |  | Juwelo | Locali e altri |  | sdn-global-live-streaming-packager-cache.3qsdn.com |  |  |
 |  | La Nuova TV | Locali e altri |  | play.video.serverroom.net |  |  |
 |  | La Tenda Tv | Locali e altri |  | 2-fss-1.streamhoster.com |  |  |
-|  | La tr3 Marsala | Locali e altri | Sicilia | tsw.streamingwebtv24.it |  |  |
+|  | La tr3 Marsala | Locali e altri | Sicilia | tsw.streamingwebtv24.it |  | non ha risposto oggi |
 |  | Lab Tv | Locali e altri |  | customer-yzibk50951uq418a.cloudflarestream.com |  |  |
 |  | LaC Tv Calabria | Locali e altri | Calabria | f5842579ff984c1c98d63b8d789673eb.msvdn.net |  |  |
 |  | L'altro Corriere TV | Locali e altri |  | 52ee6512fee4427889eba89957975fa0.msvdn.net |  |  |
@@ -287,7 +287,7 @@ Compaiono solo nella lista completa. Per metterle in una lista regionale, aggiun
 |  | PrimaFREE | Locali e altri |  | 5f22d76e220e1.streamlock.net |  |  |
 |  | Primocanale | Locali e altri | Liguria | msh0203.stream.seeweb.it |  |  |
 |  | Quarto Canale Flegreo | Locali e altri | Campania | live.mariatvcdn.com |  |  |
-|  | Ran Friul | Locali e altri | Friuli Venezia Giulia | load-balancer.azotosolutions.com |  |  |
+|  | Ran Friul | Locali e altri | Friuli Venezia Giulia | load-balancer.azotosolutions.com |  | non ha risposto oggi |
 |  | Reggio Tv | Locali e altri |  | cdn10.streamshow.it |  |  |
 |  | Rete 55 | Locali e altri | Lombardia | live1.giocabet.tv |  |  |
 |  | Rete 7 Tv | Locali e altri |  | stream.ets-sistemi.it |  |  |
@@ -385,7 +385,7 @@ Compaiono solo nella lista completa. Per metterle in una lista regionale, aggiun
 |  | tv9 Telemaremma | Locali e altri | Toscana | rtmp-live-ingest-us-east-1-universe-dacast-com.akamaized.net |  |  |
 |  | Tva Vicenza | Locali e altri | Veneto | fms.tvavicenza.it |  |  |
 |  | TVL | Locali e altri | Toscana | oj7lnw79lg82-hls-live.mariatvcdn.it |  |  |
-|  | Tvm Palermo | Locali e altri | Sicilia | 5db313b643fd8.streamlock.net |  | non ha risposto oggi |
+|  | Tvm Palermo | Locali e altri | Sicilia | 5db313b643fd8.streamlock.net |  | non risponde da 2 giorni |
 |  | Tvrs Tv | Locali e altri |  | cdn8.streamshow.it |  |  |
 |  | Umbria Tv | Locali e altri | Umbria | umbriatv.stream.rubidia.it |  |  |
 |  | UniNettuno University TV | Locali e altri |  | stream6-rai-it.akamaized.net |  | geobloccato, non verificato |
