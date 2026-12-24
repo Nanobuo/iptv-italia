@@ -1,11 +1,11 @@
 # Stato dei canali
 
-Aggiornato il 2026-12-23 da `genera_lista.ps1`.
+Aggiornato il 2026-12-24 da `genera_lista.ps1`.
 
-- **380** canali in `lista_italia.m3u`, **79** con numero LCN in `lista_nazionali.m3u`
-- **82** canali con guida EPG (9754 programmi in `guida.xml.gz`)
+- **379** canali in `lista_italia.m3u`, **79** con numero LCN in `lista_nazionali.m3u`
+- **82** canali con guida EPG (9718 programmi in `guida.xml.gz`)
 - Fonti EPG usate: epgshare01 (76), iptv-epg.org (6)
-- **3** canali tenuti anche se oggi non hanno risposto (tolleranza di 3 giorni)
+- **1** canali tenuti anche se oggi non hanno risposto (tolleranza di 3 giorni)
 
 ## Numeri LCN senza un flusso funzionante
 
@@ -25,7 +25,7 @@ Piemonte 7 · Valle d'Aosta 1 · Lombardia 16 · Trentino-Alto Adige 6 · Veneto
 
 Compaiono solo nella lista completa. Per metterle in una lista regionale, aggiungile a `regioni.csv`:
 
-111 Tv · 4 You Tv · 7 Gold · 70-80 TV · A2i TV · Alpauno · Aurora Arte · Bike Channel HD · Cafe Tv 24 · Canale 10 · Canale 2 · Canale 7 · Canale 8 · Canale Italia · Casa Italia 53 · Class TV Moda · Company Tv · Cusano Italia Tv · DellaTV · Delta Tv · Deluxe 139 · Di.Tv 80 · Donna TV · Easy Tv Canale 190 · Enjoy Television · Esperia Tv · Euro Tv · FM ITALIA · Globo Tv · Globus Television · Gold Tv · GO-TV Channel · Italia2TV · Iunior Tv · Juwelo · La Nuova TV · La Tenda Tv · Lab Tv · L'altro Corriere TV · Le Cronache TV · Maria Vision Italia · Medjugorje Italia Tv · Nautical Channel · NTI Canale 271 · Nuova Tv 1 · Nuova Tv 2 · Nuvola Tv · Odeon 24 · Onda TV · Paci Contemporary Channel · Parole di Vita · Pesca e Caccia · PrimaFREE · Reggio Tv · Rei TV · Rete 7 Tv · Rete Mia · Rete Oro Tv · Rete Sole · Rete Tv Italia · Romantica TV · RTC Quarta Rete · Rtp Tv · Sky Primafila 1 · Sky Primafila 10 · Sky Primafila 16 · Sky Primafila 18 · Sky Primafila 2 · Sky Primafila 4 · Sky Primafila 5 · Sophia Tv · Stereo 5 TV · Stiletv · Super J Tv · Supertv · Tcf Tv · Teatro Tv · Tele Club Italia · Tele Cupole · Tele Golfo RTG · Tele Jonio · Tele Laser · Tele Mia · Tele Mia Extra · Tele One · Tele Ritmo · Tele8 Tv · TeleMajg · Telemontecarlo · Travel TV · TV Campane 1 · Tv Yes · Tvrs Tv · UniNettuno University TV · Uno4 Tv
+111 Tv · 4 You Tv · 7 Gold · 70-80 TV · A2i TV · Alpauno · Aurora Arte · Bike Channel HD · Cafe Tv 24 · Canale 10 · Canale 2 · Canale 7 · Canale 8 · Canale Italia · Casa Italia 53 · Class TV Moda · Company Tv · Cusano Italia Tv · DellaTV · Delta Tv · Deluxe 139 · Di.Tv 80 · Donna TV · Easy Tv Canale 190 · Enjoy Television · Esperia Tv · Euro Tv · FM ITALIA · Globo Tv · Globus Television · Gold Tv · GO-TV Channel · Italia2TV · Iunior Tv · Juwelo · La Nuova TV · La Tenda Tv · Lab Tv · L'altro Corriere TV · Le Cronache TV · Maria Vision Italia · Medjugorje Italia Tv · Nautical Channel · NTI Canale 271 · Nuova Tv 1 · Nuova Tv 2 · Nuvola Tv · Odeon 24 · Onda TV · Paci Contemporary Channel · Parole di Vita · Pesca e Caccia · PrimaFREE · Reggio Tv · Rei TV · Rete 7 Tv · Rete Mia · Rete Oro Tv · Rete Sole · Rete Tv Italia · Romantica TV · Rtp Tv · Sky Primafila 1 · Sky Primafila 10 · Sky Primafila 16 · Sky Primafila 18 · Sky Primafila 2 · Sky Primafila 4 · Sky Primafila 5 · Sophia Tv · Stereo 5 TV · Stiletv · Super J Tv · Supertv · Tcf Tv · Teatro Tv · Tele Club Italia · Tele Cupole · Tele Golfo RTG · Tele Jonio · Tele Laser · Tele Mia · Tele Mia Extra · Tele One · Tele Ritmo · Tele8 Tv · TeleMajg · Telemontecarlo · Travel TV · TV Campane 1 · Tv Yes · Tvrs Tv · UniNettuno University TV · Uno4 Tv
 
 ## Elenco
 
@@ -137,7 +137,7 @@ Compaiono solo nella lista completa. Per metterle in una lista regionale, aggiun
 |  | Zona DAZN | Nazionali |  | edge02.cdn.omxx.net | ✓ |  |
 |  | LaC News 24 | Notizie | Calabria | f5842579ff984c1c98d63b8d789673eb.msvdn.net |  |  |
 |  | TG Norba 24 | Notizie | Puglia | live-telenorba.cdn.netrw.it |  |  |
-|  | TGS Telegiornale di Sicilia | Notizie | Sicilia | stream9.xdevel.com |  | non ha risposto oggi |
+|  | TGS Telegiornale di Sicilia | Notizie | Sicilia | stream9.xdevel.com |  |  |
 |  | TSN Tele Sondrio News | Notizie | Lombardia | 189790-castr.akamaized.net |  |  |
 |  | ACI Sport TV SD | Sport |  | webstream.multistream.it | ✓ |  |
 |  | Motori Tv | Sport |  | 64b16f23efbee.streamlock.net |  | geobloccato, non verificato |
@@ -193,7 +193,7 @@ Compaiono solo nella lista completa. Per metterle in una lista regionale, aggiun
 |  | Tele Radio Pace 4 | Musica e Radiovisione |  | j78dpr7nyq5r-hls-live.mariatvcdn.it |  |  |
 |  | TRL Tele Radio Leo | Musica e Radiovisione |  | 5db313b643fd8.streamlock.net |  |  |
 |  | TRSP Tele Radio San Pietro | Musica e Radiovisione |  | 5a1178b42cc03.streamlock.net |  |  |
-|  | Vintage Radio Tv | Musica e Radiovisione |  | 5f22d76e220e1.streamlock.net |  |  |
+|  | Vintage Radio Tv | Musica e Radiovisione |  | 5f22d76e220e1.streamlock.net |  | non ha risposto oggi |
 |  | Virgin Radio TV | Musica e Radiovisione |  | live02-seg.msr.cdn.mediaset.net | ✓ | geobloccato, non verificato |
 |  | Camera dei Deputati | Istituzionali |  | video-ar.radioradicale.it |  |  |
 |  | Senato TV | Istituzionali |  | senato-live.morescreens.com |  |  |
@@ -309,7 +309,6 @@ Compaiono solo nella lista completa. Per metterle in una lista regionale, aggiun
 |  | Rete Tv Italia | Locali e altri |  | 57068da1deb21.streamlock.net |  |  |
 |  | Romantica TV | Locali e altri |  | stream10.xdevel.com |  |  |
 |  | Rossini Tv | Locali e altri | Marche | stream.rossinitv.it |  |  |
-|  | RTC Quarta Rete | Locali e altri |  | msh0232.stream.seeweb.it |  | non risponde da 3 giorni |
 |  | RTC Telecalabria | Locali e altri | Calabria | w1.mediastreaming.it |  |  |
 |  | RTM Manduria | Locali e altri | Puglia | 5f22d76e220e1.streamlock.net |  |  |
 |  | RTN Napoli | Locali e altri | Campania | rst2.saiuzwebnetwork.it |  |  |
@@ -397,7 +396,7 @@ Compaiono solo nella lista completa. Per metterle in una lista regionale, aggiun
 |  | Tv Luna Napoli | Locali e altri | Campania | diretta.arcapuglia.it |  |  |
 |  | Tv Prato | Locali e altri | Toscana | live.mariatvcdn.com |  |  |
 |  | Tv Qui Modena | Locali e altri | Emilia-Romagna | 59d7d6f47d7fc.streamlock.net |  |  |
-|  | Tv Yes | Locali e altri |  | stream1.aswifi.it |  | non ha risposto oggi |
+|  | Tv Yes | Locali e altri |  | stream1.aswifi.it |  |  |
 |  | tv9 Telemaremma | Locali e altri | Toscana | rtmp-live-ingest-us-east-1-universe-dacast-com.akamaized.net |  |  |
 |  | Tva Vicenza | Locali e altri | Veneto | fms.tvavicenza.it |  |  |
 |  | TVL | Locali e altri | Toscana | oj7lnw79lg82-hls-live.mariatvcdn.it |  |  |
