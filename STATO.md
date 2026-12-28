@@ -1,21 +1,21 @@
 # Stato dei canali
 
-Aggiornato il 2026-12-27 da `genera_lista.ps1`.
+Aggiornato il 2026-12-28 da `genera_lista.ps1`.
 
-- **379** canali in `lista_italia.m3u`, **79** con numero LCN in `lista_nazionali.m3u`
-- **82** canali con guida EPG (9861 programmi in `guida.xml.gz`)
-- Fonti EPG usate: epgshare01 (75), iptv-epg.org (7)
-- **4** canali tenuti anche se oggi non hanno risposto (tolleranza di 3 giorni)
+- **357** canali in `lista_italia.m3u`, **78** con numero LCN in `lista_nazionali.m3u`
+- **66** canali con guida EPG (8012 programmi in `guida.xml.gz`)
+- Fonti EPG usate: epgshare01 (63), iptv-epg.org (3)
+- **1** canali tenuti anche se oggi non hanno risposto (tolleranza di 3 giorni)
 
 ## Numeri LCN senza un flusso funzionante
 
-44 Frisbee · 45 Boing Plus · 61 Club TV · 62 Donna Sport TV · 63 IlSole24ORE TV · 167 VH1 · 232 Match Music · 234 Cusano News 7 · 241 France 24
+41 K2 · 44 Frisbee · 45 Boing Plus · 61 Club TV · 62 Donna Sport TV · 63 IlSole24ORE TV · 167 VH1 · 232 Match Music · 234 Cusano News 7 · 241 France 24
 
 ## Canali con guida EPG ma senza numero LCN
 
 Possibili canali nazionali da aggiungere alla tabella `$LCN` dello script:
 
-Mediaset Italia - America · Mediaset Italia - Australia e Asia · Mediaset Italia - Europa e Africa · Comedy Central · Horse TV · Inter TV · Milan TV · Nick Jr. · Nickelodeon · Sky Arte · Sky Cinema Comedy · Sky Cinema Drama · Sky Crime · Sky Documentaries · Sky Investigation · Sky Serie · Value 24 TV · Zona DAZN · ACI Sport TV SD · Sky Sport Max · Sky Sport Moto GP · Sky Sport Tennis · Sky Sport Uno · Radio Montecarlo TV · Radio Norba Tv · Virgin Radio TV
+Mediaset Italia - America · Mediaset Italia - Australia e Asia · Mediaset Italia - Europa e Africa · Comedy Central · Horse TV · Inter TV · Milan TV · Nick Jr. · Value 24 TV · ACI Sport TV SD · Radio Norba Tv · Virgin Radio TV
 
 ## Liste regionali
 
@@ -25,7 +25,7 @@ Piemonte 7 · Valle d'Aosta 1 · Lombardia 16 · Trentino-Alto Adige 6 · Veneto
 
 Compaiono solo nella lista completa. Per metterle in una lista regionale, aggiungile a `regioni.csv`:
 
-111 Tv · 4 You Tv · 7 Gold · 70-80 TV · A2i TV · Alpauno · Aurora Arte · Bike Channel HD · Cafe Tv 24 · Canale 10 · Canale 2 · Canale 7 · Canale 8 · Canale Italia · Casa Italia 53 · Class TV Moda · Company Tv · Cusano Italia Tv · DellaTV · Delta Tv · Deluxe 139 · Di.Tv 80 · Donna TV · Easy Tv Canale 190 · Enjoy Television · Esperia Tv · Euro Tv · FM ITALIA · Globo Tv · Globus Television · Gold Tv · GO-TV Channel · Italia2TV · Iunior Tv · Juwelo · La Nuova TV · La Tenda Tv · Lab Tv · L'altro Corriere TV · Le Cronache TV · Maria Vision Italia · Medjugorje Italia Tv · Nautical Channel · NTI Canale 271 · Nuova Tv 1 · Nuova Tv 2 · Nuvola Tv · Odeon 24 · Onda TV · Paci Contemporary Channel · Parole di Vita · Pesca e Caccia · PrimaFREE · Reggio Tv · Rei TV · Rete 7 Tv · Rete Mia · Rete Oro Tv · Rete Sole · Rete Tv Italia · Romantica TV · Rtp Tv · Sky Primafila 1 · Sky Primafila 10 · Sky Primafila 16 · Sky Primafila 18 · Sky Primafila 2 · Sky Primafila 4 · Sky Primafila 5 · Sophia Tv · Stereo 5 TV · Stiletv · Super J Tv · Supertv · Tcf Tv · Teatro Tv · Tele Club Italia · Tele Cupole · Tele Golfo RTG · Tele Jonio · Tele Laser · Tele Mia · Tele Mia Extra · Tele One · Tele Ritmo · Tele8 Tv · TeleMajg · Telemontecarlo · Travel TV · TV Campane 1 · Tv Yes · Tvrs Tv · UniNettuno University TV · Uno4 Tv
+111 Tv · 4 You Tv · 7 Gold · 70-80 TV · A2i TV · Alpauno · Aurora Arte · Bike Channel HD · Cafe Tv 24 · Canale 10 · Canale 2 · Canale 7 · Canale 8 · Canale Italia · Casa Italia 53 · Class TV Moda · Company Tv · Cusano Italia Tv · DellaTV · Delta Tv · Deluxe 139 · Di.Tv 80 · Donna TV · Easy Tv Canale 190 · Enjoy Television · Esperia Tv · Euro Tv · FM ITALIA · Globo Tv · Globus Television · Gold Tv · GO-TV Channel · Italia2TV · Iunior Tv · Juwelo · La Nuova TV · La Tenda Tv · Lab Tv · L'altro Corriere TV · Le Cronache TV · Maria Vision Italia · Medjugorje Italia Tv · Nautical Channel · NTI Canale 271 · Nuova Tv 1 · Nuova Tv 2 · Nuvola Tv · Odeon 24 · Onda TV · Paci Contemporary Channel · Parole di Vita · Pesca e Caccia · PrimaFREE · Reggio Tv · Rei TV · Rete 7 Tv · Rete Mia · Rete Oro Tv · Rete Sole · Rete Tv Italia · Romantica TV · Rtp Tv · Sophia Tv · Stereo 5 TV · Stiletv · Super J Tv · Supertv · Tcf Tv · Teatro Tv · Tele Club Italia · Tele Cupole · Tele Golfo RTG · Tele Jonio · Tele Laser · Tele Mia · Tele Mia Extra · Tele One · Tele Ritmo · Tele8 Tv · TeleMajg · Telemontecarlo · Travel TV · TV Campane 1 · Tv Yes · Tvrs Tv · UniNettuno University TV · Uno4 Tv
 
 ## Elenco
 
@@ -61,7 +61,6 @@ Compaiono solo nella lista completa. Per metterle in una lista regionale, aggiun
 | 38 | Giallo | Nazionali |  | streaming.aurora.enhanced.live | ✓ |  |
 | 39 | Top Crime | Mediaset |  | live02-seg.msf.cdn.mediaset.net | ✓ | geobloccato, non verificato |
 | 40 | BOING | Mediaset |  | live02-seg.msf.cdn.mediaset.net | ✓ | geobloccato, non verificato |
-| 41 | K2 | Nazionali |  | edge02.cdn.omxx.net |  |  |
 | 42 | Rai Gulp | Rai |  | mediapolis.rai.it | ✓ | geobloccato, non verificato |
 | 43 | Rai YoYo | Rai |  | mediapolis.rai.it | ✓ | geobloccato, non verificato |
 | 46 | Cartoonito | Mediaset |  | live02-seg.msf.cdn.mediaset.net | ✓ | geobloccato, non verificato |
@@ -78,7 +77,7 @@ Compaiono solo nella lista completa. Per metterle in una lista regionale, aggiun
 | 59 | Turbo | Nazionali |  | streaming.aurora.enhanced.live | ✓ |  |
 | 60 | Sportitalia Plus | Sport |  | sportsitalia-samsungitaly.amagi.tv | ✓ |  |
 | 64 | SuperTennis | Sport |  | live-embed.supertennix.hiway.media | ✓ | geobloccato, non verificato |
-| 65 | Alma TV | Nazionali |  | 5f11919dca3bd.streamlock.net | ✓ |  |
+| 65 | Alma TV | Nazionali |  | 5f11919dca3bd.streamlock.net |  |  |
 | 66 | Radio 105 TV | Musica e Radiovisione |  | live02-seg.msr.cdn.mediaset.net |  | geobloccato, non verificato |
 | 67 | R101 TV | Nazionali |  | live02-seg.msr.cdn.mediaset.net | ✓ | geobloccato, non verificato |
 | 68 | BOM Channel | Nazionali |  | 5f22d76e220e1.streamlock.net |  |  |
@@ -114,7 +113,7 @@ Compaiono solo nella lista completa. Per metterle in una lista regionale, aggiun
 |  | Rai Italia Europa e Africa | Rai |  | d3k8wzt41aflvx.cloudfront.net |  |  |
 |  | Rai Italia Nord America | Rai |  | d3k8wzt41aflvx.cloudfront.net |  |  |
 |  | Rai Italia Sud America | Rai |  | d3k8wzt41aflvx.cloudfront.net |  |  |
-|  | Rai Scuola | Rai |  | mediapolis.rai.it | ✓ | geobloccato, non verificato |
+|  | Rai Scuola | Rai |  | mediapolis.rai.it |  | geobloccato, non verificato |
 |  | Rai Sudtirol | Rai |  | wzstreaming.rai.it |  |  |
 |  | Rai World Premium | Rai |  | d3k8wzt41aflvx.cloudfront.net |  |  |
 |  | Mediaset Italia - America | Mediaset |  | d3k8wzt41aflvx.cloudfront.net | ✓ |  |
@@ -125,16 +124,7 @@ Compaiono solo nella lista completa. Per metterle in una lista regionale, aggiun
 |  | Inter TV | Nazionali |  | d3k8wzt41aflvx.cloudfront.net | ✓ |  |
 |  | Milan TV | Nazionali |  | team-tv.co | ✓ |  |
 |  | Nick Jr. | Nazionali |  | 102.129.186.182 | ✓ |  |
-|  | Nickelodeon | Nazionali |  | edge02.cdn.omxx.net | ✓ |  |
-|  | Sky Arte | Nazionali |  | edge02.cdn.omxx.net | ✓ |  |
-|  | Sky Cinema Comedy | Nazionali |  | edge02.cdn.omxx.net | ✓ |  |
-|  | Sky Cinema Drama | Nazionali |  | edge02.cdn.omxx.net | ✓ |  |
-|  | Sky Crime | Nazionali |  | edge02.cdn.omxx.net | ✓ |  |
-|  | Sky Documentaries | Nazionali |  | edge02.cdn.omxx.net | ✓ |  |
-|  | Sky Investigation | Nazionali |  | edge02.cdn.omxx.net | ✓ |  |
-|  | Sky Serie | Nazionali |  | edge02.cdn.omxx.net | ✓ |  |
 |  | Value 24 TV | Nazionali |  | 5f22d76e220e1.streamlock.net | ✓ |  |
-|  | Zona DAZN | Nazionali |  | edge02.cdn.omxx.net | ✓ |  |
 |  | LaC News 24 | Notizie | Calabria | f5842579ff984c1c98d63b8d789673eb.msvdn.net |  |  |
 |  | TG Norba 24 | Notizie | Puglia | live-telenorba.cdn.netrw.it |  |  |
 |  | TGS Telegiornale di Sicilia | Notizie | Sicilia | stream9.xdevel.com |  |  |
@@ -144,17 +134,12 @@ Compaiono solo nella lista completa. Per metterle in una lista regionale, aggiun
 |  | Radio TV Serie A | Sport |  | legaseriea-live-prd.cdn.netrw.it |  |  |
 |  | Rete 8 Sport | Sport | Abruzzo | 64b16f23efbee.streamlock.net |  | geobloccato, non verificato |
 |  | San Marino RTV Sport | Sport |  | d2hrvno5bw6tg2.cloudfront.net |  |  |
-|  | Sky Sport Max | Sport |  | edge02.cdn.omxx.net | ✓ |  |
-|  | Sky Sport Moto GP | Sport |  | edge02.cdn.omxx.net | ✓ |  |
-|  | Sky Sport Tennis | Sport |  | edge02.cdn.omxx.net | ✓ |  |
-|  | Sky Sport Uno | Sport |  | edge02.cdn.omxx.net | ✓ |  |
 |  | Sportitalia SOLOCALCIO | Sport |  | distribution.sportitalialive.it |  | geobloccato, non verificato |
 |  | 51 Radio TV | Musica e Radiovisione |  | wms.shared.streamshow.it |  |  |
 |  | 7 RadioVisione | Musica e Radiovisione |  | stream10.xdevel.com |  |  |
 |  | Giornale Radio Tv | Musica e Radiovisione |  | 5f204aff97bee.streamlock.net |  |  |
 |  | Kiss Kiss TV | Musica e Radiovisione |  | 58f12ffd2447a.streamlock.net |  |  |
 |  | Onda Web Radio | Musica e Radiovisione |  | 178.33.224.197 |  |  |
-|  | Radio 3M InBlu | Musica e Radiovisione |  | stream.mariatvcdn.com |  | non risponde da 3 giorni |
 |  | Radio 51 Tv | Musica e Radiovisione |  | 59d7d6f47d7fc.streamlock.net |  |  |
 |  | Radio Arancia TV | Musica e Radiovisione |  | stream3.xdevel.com |  |  |
 |  | Radio Bianconera TV | Musica e Radiovisione |  | tmw.fluid.stream |  |  |
@@ -171,7 +156,7 @@ Compaiono solo nella lista completa. Per metterle in una lista regionale, aggiun
 |  | Radio Libertà | Musica e Radiovisione |  | router.xdevel.com |  |  |
 |  | Radio m2o Tv | Musica e Radiovisione |  | 4c4b867c89244861ac216426883d1ad0.msvdn.net |  |  |
 |  | Radio Monte Kronio Tv | Musica e Radiovisione | Sicilia | 648026e87a75e.streamlock.net |  |  |
-|  | Radio Montecarlo TV | Musica e Radiovisione |  | live02-seg.msr.cdn.mediaset.net | ✓ | geobloccato, non verificato |
+|  | Radio Montecarlo TV | Musica e Radiovisione |  | live02-seg.msr.cdn.mediaset.net |  | geobloccato, non verificato |
 |  | Radio Napoli Emme | Musica e Radiovisione | Campania | rtmp.streams.ovh |  |  |
 |  | Radio Norba Tv | Musica e Radiovisione | Puglia | router.xdevel.com | ✓ |  |
 |  | Radio Number One TV | Musica e Radiovisione | Lombardia | 56b50ada2d659.streamlock.net |  |  |
@@ -230,17 +215,17 @@ Compaiono solo nella lista completa. Per metterle in una lista regionale, aggiun
 |  | Canale Italia | Locali e altri |  | ovp-live.akamaized.net |  |  |
 |  | Casa Italia 53 | Locali e altri |  | ovp-live.akamaized.net |  |  |
 |  | Casa Sanremo Tv | Locali e altri | Liguria | router.xdevel.com |  |  |
-|  | Castrovillari Tv | Locali e altri | Calabria | msh0062.stream.seeweb.it |  | non risponde da 3 giorni |
+|  | Castrovillari Tv | Locali e altri | Calabria | msh0062.stream.seeweb.it |  |  |
 |  | Cittaceleste Tv | Locali e altri | Lazio | sportitaliaamd.akamaized.net |  |  |
 |  | Class TV Moda | Locali e altri |  | www.dailymotion.com |  |  |
 |  | Company Tv | Locali e altri |  | company.fluid.stream |  |  |
 |  | Cremona 1 | Locali e altri | Lombardia | cdn2.streamshow.it |  |  |
 |  | Cusano Italia Tv | Locali e altri |  | router.xdevel.com |  |  |
-|  | DellaTV | Locali e altri |  | 183.giatvcdn.com |  | non risponde da 2 giorni |
+|  | DellaTV | Locali e altri |  | 183.giatvcdn.com |  |  |
 |  | Delta Tv | Locali e altri |  | hbbtv-server.zivoli.it |  |  |
 |  | Deluxe 139 | Locali e altri |  | 59d7d6f47d7fc.streamlock.net |  |  |
 |  | Di.Tv 80 | Locali e altri |  | 5f22d76e220e1.streamlock.net |  |  |
-|  | Digital Tv7 Benevento | Locali e altri | Campania | streaming.senecadot.com |  |  |
+|  | Digital Tv7 Benevento | Locali e altri | Campania | streaming.senecadot.com |  | non ha risposto oggi |
 |  | Donna TV | Locali e altri |  | 5f11919dca3bd.streamlock.net |  |  |
 |  | Easy Tv Canale 190 | Locali e altri |  | diretta.arcapuglia.it |  |  |
 |  | E'live Brescia Tv | Locali e altri | Lombardia | 59d7d6f47d7fc.streamlock.net |  |  |
@@ -319,13 +304,6 @@ Compaiono solo nella lista completa. Per metterle in una lista regionale, aggiun
 |  | Set Tv Cilento | Locali e altri | Campania | stream1.aswifi.it |  |  |
 |  | Sicilia 24 Tv | Locali e altri | Sicilia | 5f22d76e220e1.streamlock.net |  |  |
 |  | Sienatv | Locali e altri | Toscana | router.xdevel.com |  |  |
-|  | Sky Primafila 1 | Locali e altri |  | edge02.cdn.omxx.net |  |  |
-|  | Sky Primafila 10 | Locali e altri |  | edge02.cdn.omxx.net |  |  |
-|  | Sky Primafila 16 | Locali e altri |  | edge02.cdn.omxx.net |  |  |
-|  | Sky Primafila 18 | Locali e altri |  | edge02.cdn.omxx.net |  |  |
-|  | Sky Primafila 2 | Locali e altri |  | edge02.cdn.omxx.net |  |  |
-|  | Sky Primafila 4 | Locali e altri |  | edge02.cdn.omxx.net |  |  |
-|  | Sky Primafila 5 | Locali e altri |  | edge02.cdn.omxx.net |  |  |
 |  | Sophia Tv | Locali e altri |  | bild-und-ton.stream |  |  |
 |  | Stereo 5 TV | Locali e altri |  | stream1.aswifi.it |  |  |
 |  | Stiletv | Locali e altri |  | proxy.media.convergenze.it |  |  |
@@ -391,7 +369,7 @@ Compaiono solo nella lista completa. Per metterle in una lista regionale, aggiun
 |  | Travel TV | Locali e altri |  | 5a1178b42cc03.streamlock.net |  |  |
 |  | TRC Santeramo | Locali e altri | Puglia | stream7.livinlive.it |  |  |
 |  | TSD Tv Arezzo | Locali e altri | Toscana | stream.mariatvcdn.com |  |  |
-|  | Tuscia Sabina 2000Tv | Locali e altri | Lazio | ts2000tv.streaming.nextware.it |  | non risponde da 2 giorni |
+|  | Tuscia Sabina 2000Tv | Locali e altri | Lazio | ts2000tv.streaming.nextware.it |  |  |
 |  | TV Campane 1 | Locali e altri |  | eu1.servers10.com |  |  |
 |  | Tv Luna Napoli | Locali e altri | Campania | diretta.arcapuglia.it |  |  |
 |  | Tv Prato | Locali e altri | Toscana | live.mariatvcdn.com |  |  |
