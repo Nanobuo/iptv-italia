@@ -1,11 +1,11 @@
 # Stato dei canali
 
-Aggiornato il 2026-12-28 da `genera_lista.ps1`.
+Aggiornato il 2026-12-29 da `genera_lista.ps1`.
 
 - **357** canali in `lista_italia.m3u`, **78** con numero LCN in `lista_nazionali.m3u`
-- **66** canali con guida EPG (8012 programmi in `guida.xml.gz`)
-- Fonti EPG usate: epgshare01 (63), iptv-epg.org (3)
-- **1** canali tenuti anche se oggi non hanno risposto (tolleranza di 3 giorni)
+- **69** canali con guida EPG (8322 programmi in `guida.xml.gz`)
+- Fonti EPG usate: epgshare01 (63), iptv-epg.org (6)
+- **3** canali tenuti anche se oggi non hanno risposto (tolleranza di 3 giorni)
 
 ## Numeri LCN senza un flusso funzionante
 
@@ -15,7 +15,7 @@ Aggiornato il 2026-12-28 da `genera_lista.ps1`.
 
 Possibili canali nazionali da aggiungere alla tabella `$LCN` dello script:
 
-Mediaset Italia - America · Mediaset Italia - Australia e Asia · Mediaset Italia - Europa e Africa · Comedy Central · Horse TV · Inter TV · Milan TV · Nick Jr. · Value 24 TV · ACI Sport TV SD · Radio Norba Tv · Virgin Radio TV
+Mediaset Italia - America · Mediaset Italia - Australia e Asia · Mediaset Italia - Europa e Africa · Comedy Central · Horse TV · Inter TV · Milan TV · Nick Jr. · Value 24 TV · ACI Sport TV SD · Radio Montecarlo TV · Radio Norba Tv · Virgin Radio TV
 
 ## Liste regionali
 
@@ -77,7 +77,7 @@ Compaiono solo nella lista completa. Per metterle in una lista regionale, aggiun
 | 59 | Turbo | Nazionali |  | streaming.aurora.enhanced.live | ✓ |  |
 | 60 | Sportitalia Plus | Sport |  | sportsitalia-samsungitaly.amagi.tv | ✓ |  |
 | 64 | SuperTennis | Sport |  | live-embed.supertennix.hiway.media | ✓ | geobloccato, non verificato |
-| 65 | Alma TV | Nazionali |  | 5f11919dca3bd.streamlock.net |  |  |
+| 65 | Alma TV | Nazionali |  | 5f11919dca3bd.streamlock.net | ✓ |  |
 | 66 | Radio 105 TV | Musica e Radiovisione |  | live02-seg.msr.cdn.mediaset.net |  | geobloccato, non verificato |
 | 67 | R101 TV | Nazionali |  | live02-seg.msr.cdn.mediaset.net | ✓ | geobloccato, non verificato |
 | 68 | BOM Channel | Nazionali |  | 5f22d76e220e1.streamlock.net |  |  |
@@ -113,7 +113,7 @@ Compaiono solo nella lista completa. Per metterle in una lista regionale, aggiun
 |  | Rai Italia Europa e Africa | Rai |  | d3k8wzt41aflvx.cloudfront.net |  |  |
 |  | Rai Italia Nord America | Rai |  | d3k8wzt41aflvx.cloudfront.net |  |  |
 |  | Rai Italia Sud America | Rai |  | d3k8wzt41aflvx.cloudfront.net |  |  |
-|  | Rai Scuola | Rai |  | mediapolis.rai.it |  | geobloccato, non verificato |
+|  | Rai Scuola | Rai |  | mediapolis.rai.it | ✓ | geobloccato, non verificato |
 |  | Rai Sudtirol | Rai |  | wzstreaming.rai.it |  |  |
 |  | Rai World Premium | Rai |  | d3k8wzt41aflvx.cloudfront.net |  |  |
 |  | Mediaset Italia - America | Mediaset |  | d3k8wzt41aflvx.cloudfront.net | ✓ |  |
@@ -156,7 +156,7 @@ Compaiono solo nella lista completa. Per metterle in una lista regionale, aggiun
 |  | Radio Libertà | Musica e Radiovisione |  | router.xdevel.com |  |  |
 |  | Radio m2o Tv | Musica e Radiovisione |  | 4c4b867c89244861ac216426883d1ad0.msvdn.net |  |  |
 |  | Radio Monte Kronio Tv | Musica e Radiovisione | Sicilia | 648026e87a75e.streamlock.net |  |  |
-|  | Radio Montecarlo TV | Musica e Radiovisione |  | live02-seg.msr.cdn.mediaset.net |  | geobloccato, non verificato |
+|  | Radio Montecarlo TV | Musica e Radiovisione |  | live02-seg.msr.cdn.mediaset.net | ✓ | geobloccato, non verificato |
 |  | Radio Napoli Emme | Musica e Radiovisione | Campania | rtmp.streams.ovh |  |  |
 |  | Radio Norba Tv | Musica e Radiovisione | Puglia | router.xdevel.com | ✓ |  |
 |  | Radio Number One TV | Musica e Radiovisione | Lombardia | 56b50ada2d659.streamlock.net |  |  |
@@ -215,7 +215,7 @@ Compaiono solo nella lista completa. Per metterle in una lista regionale, aggiun
 |  | Canale Italia | Locali e altri |  | ovp-live.akamaized.net |  |  |
 |  | Casa Italia 53 | Locali e altri |  | ovp-live.akamaized.net |  |  |
 |  | Casa Sanremo Tv | Locali e altri | Liguria | router.xdevel.com |  |  |
-|  | Castrovillari Tv | Locali e altri | Calabria | msh0062.stream.seeweb.it |  |  |
+|  | Castrovillari Tv | Locali e altri | Calabria | msh0062.stream.seeweb.it |  | non ha risposto oggi |
 |  | Cittaceleste Tv | Locali e altri | Lazio | sportitaliaamd.akamaized.net |  |  |
 |  | Class TV Moda | Locali e altri |  | www.dailymotion.com |  |  |
 |  | Company Tv | Locali e altri |  | company.fluid.stream |  |  |
@@ -225,7 +225,7 @@ Compaiono solo nella lista completa. Per metterle in una lista regionale, aggiun
 |  | Delta Tv | Locali e altri |  | hbbtv-server.zivoli.it |  |  |
 |  | Deluxe 139 | Locali e altri |  | 59d7d6f47d7fc.streamlock.net |  |  |
 |  | Di.Tv 80 | Locali e altri |  | 5f22d76e220e1.streamlock.net |  |  |
-|  | Digital Tv7 Benevento | Locali e altri | Campania | streaming.senecadot.com |  | non ha risposto oggi |
+|  | Digital Tv7 Benevento | Locali e altri | Campania | streaming.senecadot.com |  |  |
 |  | Donna TV | Locali e altri |  | 5f11919dca3bd.streamlock.net |  |  |
 |  | Easy Tv Canale 190 | Locali e altri |  | diretta.arcapuglia.it |  |  |
 |  | E'live Brescia Tv | Locali e altri | Lombardia | 59d7d6f47d7fc.streamlock.net |  |  |
@@ -236,7 +236,7 @@ Compaiono solo nella lista completa. Per metterle in una lista regionale, aggiun
 |  | Fano Tv | Locali e altri | Marche | diretta.arcapuglia.it |  |  |
 |  | FM ITALIA | Locali e altri |  | stream2.xdevel.com |  |  |
 |  | Globo Tv | Locali e altri |  | nrvideo1.newradio.it |  |  |
-|  | Globus Television | Locali e altri |  | cdn.cubws.com |  |  |
+|  | Globus Television | Locali e altri |  | cdn.cubws.com |  | non ha risposto oggi |
 |  | Gold Tv | Locali e altri |  | 5f11919dca3bd.streamlock.net |  |  |
 |  | GO-TV Channel | Locali e altri |  | 6zklxkbbdw9b-hls-live.mariatvcdn.it |  |  |
 |  | GRP Televisione | Locali e altri | Piemonte | webstream.multistream.it |  |  |
@@ -261,7 +261,7 @@ Compaiono solo nella lista completa. Per metterle in una lista regionale, aggiun
 |  | Maria Vision Italia | Locali e altri |  | 1601580044.rsc.cdn77.org |  |  |
 |  | Medjugorje Italia Tv | Locali e altri |  | 5f22d76e220e1.streamlock.net |  |  |
 |  | Nautical Channel | Locali e altri |  | a-cdn.klowdtv.com |  |  |
-|  | NTI Canale 271 | Locali e altri |  | www.ntimedia.it |  |  |
+|  | NTI Canale 271 | Locali e altri |  | www.ntimedia.it |  | non ha risposto oggi |
 |  | Nuova Tv 1 | Locali e altri |  | nuovatv.net |  | geobloccato, non verificato |
 |  | Nuova Tv 2 | Locali e altri |  | nuovatv.net |  | geobloccato, non verificato |
 |  | Nuvola Tv | Locali e altri |  | stream.nuvola.tv |  |  |
