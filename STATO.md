@@ -1,11 +1,11 @@
 # Stato dei canali
 
-Aggiornato il 2026-12-30 da `genera_lista.ps1`.
+Aggiornato il 2026-12-31 da `genera_lista.ps1`.
 
 - **359** canali in `lista_italia.m3u`, **79** con numero LCN in `lista_nazionali.m3u`
-- **69** canali con guida EPG (8320 programmi in `guida.xml.gz`)
-- Fonti EPG usate: epgshare01 (63), iptv-epg.org (6)
-- **2** canali tenuti anche se oggi non hanno risposto (tolleranza di 3 giorni)
+- **69** canali con guida EPG (8356 programmi in `guida.xml.gz`)
+- Fonti EPG usate: epgshare01 (64), iptv-epg.org (5)
+- **6** canali tenuti anche se oggi non hanno risposto (tolleranza di 3 giorni)
 
 ## Numeri LCN senza un flusso funzionante
 
@@ -169,7 +169,7 @@ Compaiono solo nella lista completa. Per metterle in una lista regionale, aggiun
 |  | Radio Studio Delta TV | Musica e Radiovisione |  | 5ce9406b73c33.streamlock.net |  |  |
 |  | Radio Studio TV | Musica e Radiovisione |  | stream10.xdevel.com |  |  |
 |  | Radio Taormina TV | Musica e Radiovisione | Sicilia | stream2.xdevel.com |  |  |
-|  | Radio Televisione Sarda | Musica e Radiovisione | Sardegna | stream.ejatv.com |  |  |
+|  | Radio Televisione Sarda | Musica e Radiovisione | Sardegna | stream.ejatv.com |  | non ha risposto oggi |
 |  | Radio Tivù Azzurra | Musica e Radiovisione |  | video.azotosolutions.com |  |  |
 |  | RTL 102.5 + Plus | Musica e Radiovisione |  | streamcdng14-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net |  |  |
 |  | Tele Radio Ercolano | Musica e Radiovisione | Campania | rst2.saiuzwebnetwork.it |  |  |
@@ -216,7 +216,7 @@ Compaiono solo nella lista completa. Per metterle in una lista regionale, aggiun
 |  | Canale Italia | Locali e altri |  | ovp-live.akamaized.net |  |  |
 |  | Casa Italia 53 | Locali e altri |  | ovp-live.akamaized.net |  |  |
 |  | Casa Sanremo Tv | Locali e altri | Liguria | router.xdevel.com |  |  |
-|  | Castrovillari Tv | Locali e altri | Calabria | msh0062.stream.seeweb.it |  | non risponde da 2 giorni |
+|  | Castrovillari Tv | Locali e altri | Calabria | msh0062.stream.seeweb.it |  | non risponde da 3 giorni |
 |  | Cittaceleste Tv | Locali e altri | Lazio | sportitaliaamd.akamaized.net |  |  |
 |  | Class TV Moda | Locali e altri |  | www.dailymotion.com |  |  |
 |  | Company Tv | Locali e altri |  | company.fluid.stream |  |  |
@@ -265,7 +265,7 @@ Compaiono solo nella lista completa. Per metterle in una lista regionale, aggiun
 |  | NTI Canale 271 | Locali e altri |  | www.ntimedia.it |  |  |
 |  | Nuova Tv 1 | Locali e altri |  | nuovatv.net |  | geobloccato, non verificato |
 |  | Nuova Tv 2 | Locali e altri |  | nuovatv.net |  | geobloccato, non verificato |
-|  | Nuvola Tv | Locali e altri |  | stream.nuvola.tv |  |  |
+|  | Nuvola Tv | Locali e altri |  | stream.nuvola.tv |  | non ha risposto oggi |
 |  | Odeon 24 | Locali e altri |  | 5f11919dca3bd.streamlock.net |  |  |
 |  | Onda Novara Tv | Locali e altri | Piemonte | 585b674743bbb.streamlock.net |  |  |
 |  | Onda TV | Locali e altri |  | 5926fc9c7c5b2.streamlock.net |  |  |
@@ -295,7 +295,7 @@ Compaiono solo nella lista completa. Per metterle in una lista regionale, aggiun
 |  | Rete Tv Italia | Locali e altri |  | 57068da1deb21.streamlock.net |  |  |
 |  | Romantica TV | Locali e altri |  | stream10.xdevel.com |  |  |
 |  | Rossini Tv | Locali e altri | Marche | stream.rossinitv.it |  |  |
-|  | RTC Quarta Rete | Locali e altri |  | msh0232.stream.seeweb.it |  |  |
+|  | RTC Quarta Rete | Locali e altri |  | msh0232.stream.seeweb.it |  | non ha risposto oggi |
 |  | RTC Telecalabria | Locali e altri | Calabria | w1.mediastreaming.it |  |  |
 |  | RTM Manduria | Locali e altri | Puglia | 5f22d76e220e1.streamlock.net |  |  |
 |  | RTN Napoli | Locali e altri | Campania | rst2.saiuzwebnetwork.it |  |  |
@@ -316,7 +316,7 @@ Compaiono solo nella lista completa. Per metterle in una lista regionale, aggiun
 |  | Tcf Tv | Locali e altri |  | stream10.xdevel.com |  |  |
 |  | Teatro Tv | Locali e altri |  | teatrotv.iostream.it |  |  |
 |  | Tele Abruzzo Tv | Locali e altri | Abruzzo | uk4.streamingpulse.com |  |  |
-|  | Tele Acras | Locali e altri | Sicilia | 5db313b643fd8.streamlock.net |  | non ha risposto oggi |
+|  | Tele Acras | Locali e altri | Sicilia | 5db313b643fd8.streamlock.net |  |  |
 |  | Tele Bari | Locali e altri | Puglia | w1.mediastreaming.it |  |  |
 |  | Tele Belluno | Locali e altri | Veneto | g2qd3exzy7an-hls-live.mariatvcdn.it |  |  |
 |  | Tele Boario | Locali e altri | Lombardia | stream7.xdevel.com |  |  |
@@ -371,12 +371,12 @@ Compaiono solo nella lista completa. Per metterle in una lista regionale, aggiun
 |  | Travel TV | Locali e altri |  | 5a1178b42cc03.streamlock.net |  |  |
 |  | TRC Santeramo | Locali e altri | Puglia | stream7.livinlive.it |  |  |
 |  | TSD Tv Arezzo | Locali e altri | Toscana | stream.mariatvcdn.com |  |  |
-|  | Tuscia Sabina 2000Tv | Locali e altri | Lazio | ts2000tv.streaming.nextware.it |  |  |
+|  | Tuscia Sabina 2000Tv | Locali e altri | Lazio | ts2000tv.streaming.nextware.it |  | non ha risposto oggi |
 |  | TV Campane 1 | Locali e altri |  | eu1.servers10.com |  |  |
 |  | Tv Luna Napoli | Locali e altri | Campania | diretta.arcapuglia.it |  |  |
 |  | Tv Prato | Locali e altri | Toscana | live.mariatvcdn.com |  |  |
 |  | Tv Qui Modena | Locali e altri | Emilia-Romagna | 59d7d6f47d7fc.streamlock.net |  |  |
-|  | Tv Yes | Locali e altri |  | stream1.aswifi.it |  |  |
+|  | Tv Yes | Locali e altri |  | stream1.aswifi.it |  | non ha risposto oggi |
 |  | tv9 Telemaremma | Locali e altri | Toscana | rtmp-live-ingest-us-east-1-universe-dacast-com.akamaized.net |  |  |
 |  | Tva Vicenza | Locali e altri | Veneto | fms.tvavicenza.it |  |  |
 |  | TVL | Locali e altri | Toscana | oj7lnw79lg82-hls-live.mariatvcdn.it |  |  |
